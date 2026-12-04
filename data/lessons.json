@@ -515,8 +515,8 @@
       {
        "q": "чай",
        "options": [
-        "an egg",
         "coffee",
+        "an egg",
         "tea"
        ],
        "answer": "tea",
@@ -619,8 +619,8 @@
       {
        "q": "чашка",
        "options": [
-        "an egg",
         "coffee",
+        "an egg",
         "a cup"
        ],
        "answer": "a cup",
@@ -1471,8 +1471,8 @@
        "q": "жена",
        "options": [
         "room",
-        "son",
-        "wife"
+        "wife",
+        "son"
        ],
        "answer": "wife",
        "say": "wife",
@@ -1839,10 +1839,10 @@
      "ru": "счёт"
     },
     {
-     "emoji": "💳",
-     "en": "card",
-     "tr": "кард",
-     "ru": "карта"
+     "emoji": "📸",
+     "en": "photo",
+     "tr": "фОутоу",
+     "ru": "фото"
     },
     {
      "emoji": "😋",
@@ -2044,15 +2044,15 @@
        "why": null
       },
       {
-       "q": "Valery, ___ card, please!",
+       "q": "Tanya, ___ photo is beautiful!",
        "options": [
         "you",
         "your",
         "my"
        ],
        "answer": "your",
-       "say": "Valery, your card, please!",
-       "ru": "Валерий, твою карту, пожалуйста!",
+       "say": "Tanya, your photo is beautiful!",
+       "ru": "Таня, твоё фото красивое!",
        "emoji": null,
        "why": null
       }
@@ -2202,7 +2202,7 @@
        "options": [
         "soup",
         "wine",
-        "card"
+        "photo"
        ],
        "answer": "soup",
        "say": "soup",
@@ -2226,8 +2226,8 @@
       {
        "q": "рыба",
        "options": [
-        "fish",
         "salad",
+        "fish",
         "delicious"
        ],
        "answer": "fish",
@@ -2279,8 +2279,8 @@
        "q": "шампанское",
        "options": [
         "champagne",
-        "breakfast",
-        "the bill"
+        "the bill",
+        "breakfast"
        ],
        "answer": "champagne",
        "say": "champagne",
@@ -2328,23 +2328,23 @@
        "why": null
       },
       {
-       "q": "карта",
+       "q": "фото",
        "options": [
-        "card",
         "on holiday",
+        "photo",
         "champagne"
        ],
-       "answer": "card",
-       "say": "card",
+       "answer": "photo",
+       "say": "photo",
        "ru": null,
-       "emoji": "💳",
+       "emoji": "📸",
        "why": null
       },
       {
        "q": "очень вкусно",
        "options": [
-        "delicious",
         "the bill",
+        "delicious",
         "soup"
        ],
        "answer": "delicious",
@@ -2457,15 +2457,15 @@
        "extra": []
       },
       {
-       "ru": "Мой кофе просто кофе.",
-       "answer": "My coffee is just coffee",
-       "say": "My coffee is just coffee",
+       "ru": "Стоп! Сначала фото!",
+       "answer": "Stop! Photo first",
+       "say": "Stop! Photo first",
        "extra": []
       },
       {
-       "ru": "Твою карту, пожалуйста!",
-       "answer": "Your card, please",
-       "say": "Your card, please",
+       "ru": "Мои яйца холодные!",
+       "answer": "My eggs are cold",
+       "say": "My eggs are cold",
        "extra": []
       },
       {
@@ -2524,7 +2524,7 @@
   "Is she at home?": "audio/63cc24193a.mp3",
   "It is cold": "audio/a47cebe68e.mp3",
   "It is cold.": "audio/c5444b9208.mp3",
-  "My coffee is just coffee": "audio/3d14258614.mp3",
+  "My eggs are cold": "audio/09d385d92e.mp3",
   "My husband drinks coffee": "audio/8d601674f3.mp3",
   "My mother is at work.": "audio/a7aabdab06.mp3",
   "My name is Tatiana": "audio/6cc871955f.mp3",
@@ -2539,6 +2539,8 @@
   "She is a doctor.": "audio/f004b9994c.mp3",
   "She is a teacher": "audio/81573ff9b0.mp3",
   "She is a teacher.": "audio/3f42c27493.mp3",
+  "Stop! Photo first": "audio/3fb55a1168.mp3",
+  "Tanya, your photo is beautiful!": "audio/22b378b7c6.mp3",
   "Tatiana and Valery are from Russia.": "audio/1c80fd9054.mp3",
   "Tatiana's son": "audio/dcab7f7f10.mp3",
   "Thank you very much": "audio/d903e64cbc.mp3",
@@ -2553,7 +2555,6 @@
   "This is my wife.": "audio/b2673e8bd7.mp3",
   "Two cups.": "audio/e1d52d4883.mp3",
   "Valery's wife": "audio/b68de11b17.mp3",
-  "Valery, your card, please!": "audio/41c9444e87.mp3",
   "We are from Russia": "audio/ac634e89f4.mp3",
   "We are happy.": "audio/0d789b3741.mp3",
   "We are on holiday": "audio/691b02b5d0.mp3",
@@ -2568,7 +2569,6 @@
   "What is your name?": "audio/f6429fe0f1.mp3",
   "Yes, I am.": "audio/e7085ee481.mp3",
   "You are my friend.": "audio/4254f1e9df.mp3",
-  "Your card, please": "audio/e88a90b83c.mp3",
   "a book": "audio/e05f384d99.mp3",
   "a child / children": "audio/5c090d923f.mp3",
   "a cup": "audio/3cd10802c2.mp3",
@@ -2586,7 +2586,6 @@
   "bread": "audio/dba7b12a19.mp3",
   "breakfast": "audio/835ef6c0b2.mp3",
   "cake": "audio/a1b8585122.mp3",
-  "card": "audio/5dd2199ad6.mp3",
   "champagne": "audio/5596efe53a.mp3",
   "coffee": "audio/24eb05d183.mp3",
   "cold": "audio/75e52a0ecf.mp3",
@@ -2623,6 +2622,7 @@
   "on holiday": "audio/77aa795a41.mp3",
   "one": "audio/f97c5d2994.mp3",
   "our": "audio/162e31afc5.mp3",
+  "photo": "audio/5ae0c1c8a5.mp3",
   "potatoes": "audio/e1a1f0be30.mp3",
   "room": "audio/fef2576d54.mp3",
   "salad": "audio/c2e055acd7.mp3",

@@ -125,7 +125,7 @@ W2 = [("🙋", "my", "май", "мой, моя"), ("👉", "your", "ё", "тво
       ("👨‍👩‍👧", "their", "зэа", "их"), ("📛", "name", "нэйм", "имя"), ("📋", "menu", "мЕнью", "меню"), ("🍳", "breakfast", "брЭкфэст", "завтрак"),
       ("🍲", "soup", "суп", "суп"), ("🥗", "salad", "сЭлэд", "салат"), ("🐟", "fish", "фиш", "рыба"), ("🥩", "steak", "стэйк", "стейк"), ("🥔", "potatoes", "пэтЭйтоуз", "картошка"),
       ("🍷", "wine", "вайн", "вино"), ("🥂", "champagne", "шэмпЭйн", "шампанское"), ("🍺", "beer", "бИэ", "пиво"), ("🍰", "cake", "кейк", "торт"),
-      ("🧾", "the bill", "зэ бил", "счёт"), ("💳", "card", "кард", "карта"), ("😋", "delicious", "дилИшэс", "очень вкусно"), ("🌴", "on holiday", "он хОлидэй", "в отпуске")]
+      ("🧾", "the bill", "зэ бил", "счёт"), ("📸", "photo", "фОутоу", "фото"), ("😋", "delicious", "дилИшэс", "очень вкусно"), ("🌴", "on holiday", "он хОлидэй", "в отпуске")]
 
 L2 = dict(
     id=2, title="Урок 2", subtitle="Чей? my, your, his, her, our, their",
@@ -146,7 +146,7 @@ L2 = dict(
                     ch("___ room is big.", ["Our", "We", "Us"], "Our", say="Our room is big.", ru="Наш номер большой."),
                     ch("I love ___ wife.", ["my", "his", "your"], "my", say="I love my wife.", ru="Я люблю свою жену."),
                     ch("They are at ___ hotel.", ["they", "their", "our"], "their", say="They are at their hotel.", ru="Они в своём отеле."),
-                    ch("Valery, ___ card, please!", ["you", "your", "my"], "your", say="Valery, your card, please!", ru="Валерий, твою карту, пожалуйста!")]),
+                    ch("Tanya, ___ photo is beautiful!", ["you", "your", "my"], "your", say="Tanya, your photo is beautiful!", ru="Таня, твоё фото красивое!")]),
         dict(id="l2-s", type="choose", title="Жена Валерия: 's", topic="Притяжательное 's", hint="жена Валерия = Valery's wife",
              items=[ch("жена Валерия", ["Valery's wife", "wife Valery", "Valery wife's"], "Valery's wife", say="Valery's wife"),
                     ch("сын Татьяны", ["son Tatiana", "Tatiana's son", "Tatianas son"], "Tatiana's son", say="Tatiana's son"),
@@ -162,7 +162,7 @@ L2 = dict(
                     ls("A glass of champagne, please!", ["A glass of champagne, please!", "A glass of wine, please!", "A cup of coffee, please!"]), ls("We are on holiday!", ["We are on holiday!", "We are at home!", "We are at work!"])]),
         dict(id="l2-story", type="build", title="Фразы из мультика", topic="Фразы из мультика", hint="Как в ресторане",
              items=[bd("Бокал шампанского, пожалуйста!", "A glass of champagne, please"), bd("Мы в отпуске!", "We are on holiday"),
-                    bd("Мой кофе просто кофе.", "My coffee is just coffee"), bd("Твою карту, пожалуйста!", "Your card, please"), bd("Счёт, пожалуйста!", "The bill, please")]),
+                    bd("Стоп! Сначала фото!", "Stop! Photo first"), bd("Мои яйца холодные!", "My eggs are cold"), bd("Счёт, пожалуйста!", "The bill, please")]),
     ])
 
 LESSONS = [L0, L1, L2]

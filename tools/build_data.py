@@ -21,9 +21,14 @@ def tts(text, out):
     if _k is None:
         from kokoro_onnx import Kokoro
         _k = Kokoro("/tmp/kok/kokoro.onnx", "/tmp/kok/voices.bin")
-    ph = _k.tokenizer.phonemize(text.replace(" / ", ", "), "en-us")
-    for a, b in PHON.items(): ph = ph.replace(a, b)
-    a, sr = _k.create(ph, voice="af_heart", speed=0.88, lang="en-us", is_phonemes=True)
+    sys.path.insert(0, ROOT + "/tools")
+    from shortfix import short_fix
+    def gen(t):
+        ph = _k.tokenizer.phonemize(t, "en-us")
+        for a_, b_ in PHON.items(): ph = ph.replace(a_, b_)
+        return _k.create(ph, voice="af_heart", speed=0.8, lang="en-us", is_phonemes=True)
+    t = text.replace(" / ", ", ")
+    a, sr = short_fix(gen, t)
     a = np.asarray(a, np.float32); a = a / (np.abs(a).max() or 1) * 0.9
     a = np.concatenate([np.zeros(int(sr * 0.08), np.float32), a, np.zeros(int(sr * 0.15), np.float32)])
     sf.write("/tmp/_a.wav", a, sr)

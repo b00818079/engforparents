@@ -10,21 +10,21 @@
      "id": "l0-grammar",
      "kind": "grammar",
      "title": "Грамматика с Иваном и Эммой",
-     "src": "videos/l0-grammar.mp4",
+     "src": "videos/l0-grammar.mp4?v=2",
      "poster": "videos/l0-grammar.jpg"
     },
     {
      "id": "l0-words",
      "kind": "words",
      "title": "Слова: на кухне",
-     "src": "videos/l0-words.mp4",
+     "src": "videos/l0-words.mp4?v=2",
      "poster": "videos/l0-words.jpg"
     },
     {
      "id": "l0-story",
      "kind": "story",
      "title": "Мультик: Кафе в аэропорту",
-     "src": "videos/l0-story.mp4",
+     "src": "videos/l0-story.mp4?v=2",
      "poster": "videos/l0-story.jpg"
     }
    ],
@@ -515,8 +515,8 @@
       {
        "q": "чай",
        "options": [
-        "coffee",
         "an egg",
+        "coffee",
         "tea"
        ],
        "answer": "tea",
@@ -555,8 +555,8 @@
        "q": "молоко",
        "options": [
         "music",
-        "milk",
-        "a phone"
+        "a phone",
+        "milk"
        ],
        "answer": "milk",
        "say": "milk",
@@ -567,8 +567,8 @@
       {
        "q": "хлеб",
        "options": [
-        "bread",
         "eat",
+        "bread",
         "a child / children"
        ],
        "answer": "bread",
@@ -619,8 +619,8 @@
       {
        "q": "чашка",
        "options": [
-        "coffee",
         "an egg",
+        "coffee",
         "a cup"
        ],
        "answer": "a cup",
@@ -783,21 +783,21 @@
      "id": "l1-grammar",
      "kind": "grammar",
      "title": "Грамматика: am, is, are",
-     "src": "videos/l1-grammar.mp4",
+     "src": "videos/l1-grammar.mp4?v=2",
      "poster": "videos/l1-grammar.jpg"
     },
     {
      "id": "l1-words",
      "kind": "words",
      "title": "Слова: семья и люди",
-     "src": "videos/l1-words.mp4",
+     "src": "videos/l1-words.mp4?v=2",
      "poster": "videos/l1-words.jpg"
     },
     {
      "id": "l1-story",
      "kind": "story",
      "title": "Мультик: Отель",
-     "src": "videos/l1-story.mp4",
+     "src": "videos/l1-story.mp4?v=2",
      "poster": "videos/l1-story.jpg"
     }
    ],
@@ -1548,8 +1548,8 @@
       {
        "q": "голодный",
        "options": [
-        "hungry",
         "room",
+        "hungry",
         "son"
        ],
        "answer": "hungry",
@@ -1705,21 +1705,21 @@
      "id": "l2-grammar",
      "kind": "grammar",
      "title": "Грамматика: мой, твой, его, её",
-     "src": "videos/l2-grammar.mp4",
+     "src": "videos/l2-grammar.mp4?v=2",
      "poster": "videos/l2-grammar.jpg"
     },
     {
      "id": "l2-words",
      "kind": "words",
      "title": "Слова: еда и ресторан",
-     "src": "videos/l2-words.mp4",
+     "src": "videos/l2-words.mp4?v=2",
      "poster": "videos/l2-words.jpg"
     },
     {
      "id": "l2-story",
      "kind": "story",
      "title": "Мультик: Завтрак в ресторане",
-     "src": "videos/l2-story.mp4",
+     "src": "videos/l2-story.mp4?v=2",
      "poster": "videos/l2-story.jpg"
     }
    ],
@@ -2201,8 +2201,8 @@
        "q": "суп",
        "options": [
         "soup",
-        "wine",
-        "photo"
+        "photo",
+        "wine"
        ],
        "answer": "soup",
        "say": "soup",
@@ -2226,8 +2226,8 @@
       {
        "q": "рыба",
        "options": [
-        "salad",
         "fish",
+        "salad",
         "delicious"
        ],
        "answer": "fish",
@@ -2265,8 +2265,8 @@
       {
        "q": "вино",
        "options": [
-        "wine",
         "champagne",
+        "wine",
         "delicious"
        ],
        "answer": "wine",

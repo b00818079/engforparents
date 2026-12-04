@@ -45,9 +45,9 @@ def word_quiz(lst, n=None):
 
 L0 = dict(
     id=0, title="Урок 0", subtitle="Фундамент: порядок слов, a/an/the, много",
-    videos=[dict(id="l0-grammar", kind="grammar", title="Грамматика с Иваном и Эммой", src="videos/l0-grammar.mp4", poster="videos/l0-grammar.jpg"),
-            dict(id="l0-words", kind="words", title="Слова: на кухне", src="videos/l0-words.mp4", poster="videos/l0-words.jpg"),
-            dict(id="l0-story", kind="story", title="Мультик: Кафе в аэропорту", src="videos/l0-story.mp4", poster="videos/l0-story.jpg")],
+    videos=[dict(id="l0-grammar", kind="grammar", title="Грамматика с Иваном и Эммой", src="videos/l0-grammar.mp4?v=2", poster="videos/l0-grammar.jpg"),
+            dict(id="l0-words", kind="words", title="Слова: на кухне", src="videos/l0-words.mp4?v=2", poster="videos/l0-words.jpg"),
+            dict(id="l0-story", kind="story", title="Мультик: Кафе в аэропорту", src="videos/l0-story.mp4?v=2", poster="videos/l0-story.jpg")],
     words=words(W0),
     exercises=[
         dict(id="l0-order", type="build", title="Порядок слов", topic="Порядок слов", hint="Кто → делает → что",
@@ -83,9 +83,9 @@ L0 = dict(
 V = "am is are".split()
 L1 = dict(
     id=1, title="Урок 1", subtitle="Глагол to be: am, is, are",
-    videos=[dict(id="l1-grammar", kind="grammar", title="Грамматика: am, is, are", src="videos/l1-grammar.mp4", poster="videos/l1-grammar.jpg"),
-            dict(id="l1-words", kind="words", title="Слова: семья и люди", src="videos/l1-words.mp4", poster="videos/l1-words.jpg"),
-            dict(id="l1-story", kind="story", title="Мультик: Отель", src="videos/l1-story.mp4", poster="videos/l1-story.jpg")],
+    videos=[dict(id="l1-grammar", kind="grammar", title="Грамматика: am, is, are", src="videos/l1-grammar.mp4?v=2", poster="videos/l1-grammar.jpg"),
+            dict(id="l1-words", kind="words", title="Слова: семья и люди", src="videos/l1-words.mp4?v=2", poster="videos/l1-words.jpg"),
+            dict(id="l1-story", kind="story", title="Мультик: Отель", src="videos/l1-story.mp4?v=2", poster="videos/l1-story.jpg")],
     words=words(W1),
     exercises=[
         dict(id="l1-pron", type="choose", title="Кто? Местоимения", topic="Местоимения", hint="I, you, he, she, it, we, they",
@@ -129,9 +129,9 @@ W2 = [("🙋", "my", "май", "мой, моя"), ("👉", "your", "ё", "тво
 
 L2 = dict(
     id=2, title="Урок 2", subtitle="Чей? my, your, his, her, our, their",
-    videos=[dict(id="l2-grammar", kind="grammar", title="Грамматика: мой, твой, его, её", src="videos/l2-grammar.mp4", poster="videos/l2-grammar.jpg"),
-            dict(id="l2-words", kind="words", title="Слова: еда и ресторан", src="videos/l2-words.mp4", poster="videos/l2-words.jpg"),
-            dict(id="l2-story", kind="story", title="Мультик: Завтрак в ресторане", src="videos/l2-story.mp4", poster="videos/l2-story.jpg")],
+    videos=[dict(id="l2-grammar", kind="grammar", title="Грамматика: мой, твой, его, её", src="videos/l2-grammar.mp4?v=2", poster="videos/l2-grammar.jpg"),
+            dict(id="l2-words", kind="words", title="Слова: еда и ресторан", src="videos/l2-words.mp4?v=2", poster="videos/l2-words.jpg"),
+            dict(id="l2-story", kind="story", title="Мультик: Завтрак в ресторане", src="videos/l2-story.mp4?v=2", poster="videos/l2-story.jpg")],
     words=words(W2),
     exercises=[
         dict(id="l2-pairs", type="choose", title="Кто → чей", topic="Притяжательные: пары", hint="I → my · you → your · he → his · she → her · we → our · they → their",

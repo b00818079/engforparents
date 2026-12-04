@@ -45,6 +45,7 @@ function lessonProgress(l, p) {
   const done = l.videos.filter(v => p.videos[v.id]).length + l.exercises.filter(e => (p.ex[e.id] || {}).stars > 0).length;
   return { done, total, pct: Math.round(done / total * 100) };
 }
+const isMix = id => id === "mistakes" || id === "review";
 function mistakesList(p) { return Object.entries(p.mistakes).filter(([, m]) => m.count > 0); }
 function toast(t) { const d = document.createElement("div"); d.className = "toast"; d.textContent = t; document.body.appendChild(d); setTimeout(() => d.remove(), 2200); }
 
@@ -71,8 +72,8 @@ function home() {
   const stops = DATA.lessons.map(l => { const g = lessonProgress(l, p);
     return `<button class="stop ${g.pct === 100 ? "done" : ""}" data-go="lesson-${l.id}"><span class="num">${g.pct === 100 ? "✓" : l.id}</span><span style="flex:1"><h2>${esc(l.title)}</h2><p>${esc(l.subtitle)}</p><span class="bar"><i style="width:${g.pct}%"></i></span></span></button>`; }).join("");
   const next = `<div class="stop locked"><span class="num">${DATA.lessons.length}</span><span><h2>Урок ${DATA.lessons.length}</h2><p>Скоро появится 🔒</p></span></div>`;
-  const mc = mistakesList(p).length;
-  shell(`<div class="sec">ВАШ МАРШРУТ</div><div class="map"><div class="route"></div>${stops}${next}</div>
+  const mc = mistakesList(p).length, rv = reviewItems(p).length;
+  shell(`${rv ? `<button class="ex" data-go="review" style="border:3px solid var(--v)"><span class="ic">🔁</span><span><b>Повторение дня: ${rv}</b><span>Ваши ошибки и слабые темы. 5 минут</span></span></button>` : ""}<div class="sec">ВАШ МАРШРУТ</div><div class="map"><div class="route"></div>${stops}${next}</div>
    ${mc ? `<button class="ex" data-go="mistakes"><span class="ic">🎯</span><span><b>Мои ошибки: ${mc}</b><span>Повторите то, что не получилось</span></span></button>` : ""}`, "home");
 }
 
@@ -101,7 +102,7 @@ function video(vid) {
 // ---------- exercises ----------
 function startEx(exId, items, title) {
   const ex = exById(exId);
-  run = { exId, ex: ex || { id: "mistakes", title: "Мои ошибки", type: "mixed", hint: "" }, items: items || shuffle(ex.items.map((it, i) => ({ it, i, type: ex.type, exId }))), i: 0, score: 0, answered: false, built: [], title: title || ex.title };
+  run = { started: Date.now(), exId, ex: ex || { id: exId, title, type: "mixed", hint: "" }, items: items || shuffle(ex.items.map((it, i) => ({ it, i, type: ex.type, exId }))), i: 0, score: 0, answered: false, built: [], title: title || ex.title };
   showItem();
 }
 function showItem() {
@@ -130,7 +131,7 @@ function showItem() {
      <div class="tiles">${pool.map(t => `<button class="tile" data-p="${t.k}">${esc(t.w)}</button>`).join("")}</div><div class="fb" id="fb"></div>
      <div class="row"><button class="btn ghost" id="clr">Стереть</button><button class="btn" id="chk" ${run.built.length === words.length ? "" : "disabled"}>Проверить</button></div>`;
   }
-  shell(`<button class="back" data-go="${run.exId === "mistakes" ? "mistakes" : "lesson-" + lessonOf(run.exId).id}">← Выйти</button>
+  shell(`<button class="back" data-go="${isMix(run.exId) ? (run.exId === "review" ? "home" : "mistakes") : "lesson-" + lessonOf(run.exId).id}">← Выйти</button>
    <div class="prog"><span class="bar"><i style="width:${pct}%"></i></span><b>${run.i + 1} / ${run.items.length}</b></div>
    <div class="card">${body}</div>${ex.hint && type !== "choose" ? `<div class="hint">💡 ${esc(ex.hint)}</div>` : ""}`, "home");
 }
@@ -138,11 +139,22 @@ function answer(ok, given, correctText) {
   if (run.answered) return; run.answered = true;
   const { it, i, exId, type } = run.items[run.i]; const ex = exById(exId); const l = lessonOf(exId);
   if (ok) run.score++;
-  const p = P(); const key = exId + "#" + i;
-  if (!ok) p.mistakes[key] = { ex: exId, i, count: ((p.mistakes[key] || {}).count || 0) + 1 };
-  else if (p.mistakes[key]) { p.mistakes[key].count = Math.max(0, p.mistakes[key].count - 1); }
+  const p = P(); const key = exId + "#" + i, now = Date.now(), DAY = 864e5;
+  p.items = p.items || {};
+  const st = p.items[key] || { n: 0, ok: 0, streak: 0, run: 0, due: 0 };
+  const newRun = st.run !== run.started;
+  st.n++;
+  if (ok) { st.ok++; if (newRun) st.streak++; st.due = now + DAY * [1, 2, 4, 8, 16][Math.min(Math.max(st.streak - 1, 0), 4)]; }
+  else { st.streak = 0; st.due = now; }
+  st.run = run.started; p.items[key] = st;
+  if (!ok) p.mistakes[key] = { ex: exId, i, count: ((p.mistakes[key] || {}).count || 0) + 1, streak: 0, run: run.started };
+  else if (p.mistakes[key]) {
+    const m = p.mistakes[key];
+    if (m.run !== run.started) { m.streak = (m.streak || 0) + 1; m.run = run.started; }
+    if (m.streak >= 2) delete p.mistakes[key];
+  }
   p.log.push({ t: Date.now(), topic: ex.topic, ok: ok ? 1 : 0 }); p.log = p.log.slice(-3000); saveP(p);
-  track({ type: "answer", lesson: l.title, exercise: ex.title, topic: ex.topic, item: it.q || it.ru || it.say, answer: given, right: correctText, correct: ok ? 1 : 0, mode: run.exId === "mistakes" ? "ошибки" : "урок" });
+  track({ type: "answer", lesson: l.title, exercise: ex.title, topic: ex.topic, item: it.q || it.ru || it.say, answer: given, right: correctText, correct: ok ? 1 : 0, mode: run.exId === "mistakes" ? "ошибки" : run.exId === "review" ? "повторение" : "урок" });
   const fb = document.getElementById("fb"); fb.className = "fb " + (ok ? "ok" : "no");
   fb.innerHTML = ok ? "✓ Верно! " + colorize(correctText) : "Правильно так: " + colorize(correctText);
   if (it.say) play(it.say);
@@ -154,24 +166,46 @@ function answer(ok, given, correctText) {
 function finishEx() {
   const tot = run.items.length, pct = Math.round(run.score / tot * 100), stars = pct >= 90 ? 3 : pct >= 70 ? 2 : pct >= 40 ? 1 : 0;
   const p = P();
-  if (run.exId !== "mistakes") { const r = p.ex[run.exId] || { best: 0, stars: 0, tries: 0 }; r.tries++; r.best = Math.max(r.best, pct); r.stars = Math.max(r.stars, stars); p.ex[run.exId] = r; saveP(p);
+  if (!isMix(run.exId)) { const r = p.ex[run.exId] || { best: 0, stars: 0, tries: 0 }; r.tries++; r.best = Math.max(r.best, pct); r.stars = Math.max(r.stars, stars); p.ex[run.exId] = r; saveP(p);
     track({ type: "result", lesson: lessonOf(run.exId).title, exercise: run.title, correct: pct + "%" }); }
-  const back = run.exId === "mistakes" ? "mistakes" : "lesson-" + lessonOf(run.exId).id;
+  if (isMix(run.exId)) track({ type: "result", lesson: "", exercise: run.title, correct: pct + "%" });
+  const back = isMix(run.exId) ? (run.exId === "review" ? "home" : "mistakes") : "lesson-" + lessonOf(run.exId).id;
   shell(`<div class="card done-card" style="margin-top:30px"><div class="emo">${stars === 3 ? "🏆" : stars >= 1 ? "🌟" : "💪"}</div><div class="q">${stars === 3 ? "Отлично!" : stars >= 1 ? "Хорошо!" : "Ничего, ещё раз!"}</div>
    <div class="qru">Правильно ${run.score} из ${tot} · ${pct}%</div><div style="font-size:34px;margin-top:8px">${starStr(stars)}</div>
    <div class="row"><button class="btn" id="again">Ещё раз</button><button class="btn ghost" data-go="${back}">Готово</button></div></div>`, "home");
-  const id = run.exId; document.getElementById("again").onclick = () => id === "mistakes" ? mistakes(true) : startEx(id);
+  const id = run.exId; document.getElementById("again").onclick = () => id === "mistakes" ? mistakes(true) : id === "review" ? review(true) : startEx(id);
 }
 
 function mistakes(start) {
   const p = P(); const list = mistakesList(p);
   const items = list.map(([k, m]) => { const ex = exById(m.ex); return ex && ex.items[m.i] ? { it: ex.items[m.i], i: m.i, type: ex.type, exId: m.ex } : null; }).filter(Boolean);
   if (start && items.length) return startEx("mistakes", shuffle(items).slice(0, 15), "Мои ошибки");
-  shell(`<div class="h">Мои ошибки 🎯</div><p class="sub">Здесь собираются задания, в которых были ошибки. Ответили правильно, и задание уходит.</p>
+  shell(`<div class="h">Мои ошибки 🎯</div><p class="sub">Здесь собираются задания с ошибками. Задание уходит, когда вы ответите правильно два раза подряд в разные дни или заходы.</p>
    ${items.length ? `<div class="card"><div class="emo">🎯</div><div class="q">${items.length} ${items.length === 1 ? "задание" : "заданий"}</div><div class="row"><button class="btn coral" id="go">Повторить</button></div></div>
    <div class="sec">ТЕМЫ</div>${[...new Set(items.map(x => exById(x.exId).topic))].map(t => `<div class="ex" style="min-height:56px"><span class="ic">📌</span><b>${esc(t)}</b></div>`).join("")}`
      : `<div class="empty">Ошибок пока нет. Отличная работа! 👏</div>`}`, "mistakes");
   const g = document.getElementById("go"); if (g) g.onclick = () => mistakes(true);
+}
+
+function reviewItems(p) {
+  const now = Date.now(), out = [], seen = new Set();
+  const add = (exId, i) => { const k = exId + "#" + i; if (seen.has(k)) return; const ex = exById(exId); if (!ex || !ex.items[i]) return; seen.add(k); out.push({ it: ex.items[i], i, type: ex.type, exId }); };
+  Object.values(p.mistakes).filter(m => m.count > 0).sort((a, b) => b.count - a.count).forEach(m => add(m.ex, m.i));
+  const topics = {};
+  for (const x of p.log) { const t = topics[x.topic] || (topics[x.topic] = { n: 0, ok: 0 }); t.n++; t.ok += x.ok; }
+  const weak = Object.entries(topics).filter(([, v]) => v.n >= 3 && v.ok / v.n < 0.8).sort((a, b) => a[1].ok / a[1].n - b[1].ok / b[1].n).map(([t]) => t);
+  const items = p.items || {};
+  for (const t of weak) for (const l of DATA.lessons) for (const ex of l.exercises) if (ex.topic === t)
+    shuffle(ex.items.map((_, i) => i)).forEach(i => { const st = items[ex.id + "#" + i]; if (!st || st.streak < 2) add(ex.id, i); });
+  Object.entries(items).filter(([, st]) => st.due && st.due <= now).sort((a, b) => a[1].due - b[1].due).forEach(([k]) => { const [e, i] = k.split("#"); add(e, +i); });
+  return out.slice(0, 12);
+}
+function review(start) {
+  const items = reviewItems(P());
+  if (start && items.length) return startEx("review", shuffle(items), "Повторение дня");
+  shell(`<div class="h">Повторение дня 🔁</div><p class="sub">Подборка из ваших ошибок и самых слабых тем. Каждый день новая.</p>
+   ${items.length ? `<div class="card"><div class="emo">🔁</div><div class="q">${items.length} заданий</div><div class="row"><button class="btn coral" id="go">Начать</button></div></div>` : '<div class="empty">На сегодня повторять нечего. Проходите новые уроки! 🎉</div>'}`, "home");
+  const g = document.getElementById("go"); if (g) g.onclick = () => review(true);
 }
 
 let dictLesson = "all", flash = null;
@@ -215,6 +249,7 @@ function stats() {
   shell(`<div class="h">Мои успехи 📊</div><p class="sub">${PROFILES[me].name}: статистика на этом телефоне</p>
    <div class="kpis"><div class="kpi"><b>${vids}</b><span>видео</span></div><div class="kpi"><b>${exs}</b><span>упражнений</span></div><div class="kpi"><b>${acc}%</b><span>точность</span></div></div>
    <div class="kpis"><div class="kpi"><b>${log.length}</b><span>ответов</span></div><div class="kpi"><b>${days}</b><span>дней занятий</span></div><div class="kpi"><b>${mistakesList(p).length}</b><span>к повтору</span></div></div>
+   <div class="kpis" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div class="kpi"><b>${Object.values(p.items || {}).filter(x => x.streak >= 2).length}</b><span>заданий выучено</span></div><div class="kpi"><b>${Object.values(p.items || {}).filter(x => x.streak < 2).length}</b><span>в работе</span></div></div>
    <div class="stat"><h3>Темы: от слабых к сильным</h3>${rows.length ? rows.map(([t, v]) => { const pc = Math.round(v.ok / v.n * 100);
      return `<div class="trow"><span class="l">${esc(t)}</span><span class="bar"><i style="width:${pc}%;background:${pc < 60 ? "var(--v)" : pc < 85 ? "var(--sun)" : "var(--x)"}"></i></span><span class="p">${pc}%</span></div>`; }).join("") : '<div class="empty">Пока нет ответов. Начните с урока 0!</div>'}</div>
    <p class="sub" style="font-size:15px">Все ответы ${window.STATS_URL ? "отправляются Ярославу" : "сохраняются на телефоне"}, чтобы готовить уроки по вашим слабым местам.${ls.get("efp-queue", []).length && window.STATS_URL ? ` В очереди на отправку: ${ls.get("efp-queue", []).length}.` : ""}</p>`, "stats");
@@ -240,6 +275,7 @@ function route() {
   if (h === "dict") return dict();
   if (h.startsWith("dict-")) return dict(h.slice(5));
   if (h === "mistakes") return mistakes();
+  if (h === "review") return review();
   if (h === "stats") return stats();
   if (h === "profile") return profile();
   home();

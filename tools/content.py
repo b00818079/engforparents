@@ -121,4 +121,48 @@ L1 = dict(
                     bd("Номер большой?", "Is it a big room"), bd("Я голоден!", "I am hungry")]),
     ])
 
-LESSONS = [L0, L1]
+W2 = [("🙋", "my", "май", "мой, моя"), ("👉", "your", "ё", "твой, ваш"), ("👨", "his", "хиз", "его"), ("👩", "her", "хё", "её"), ("👫", "our", "Ауэ", "наш"),
+      ("👨‍👩‍👧", "their", "зэа", "их"), ("📛", "name", "нэйм", "имя"), ("📋", "menu", "мЕнью", "меню"), ("🍳", "breakfast", "брЭкфэст", "завтрак"),
+      ("🍲", "soup", "суп", "суп"), ("🥗", "salad", "сЭлэд", "салат"), ("🐟", "fish", "фиш", "рыба"), ("🥩", "steak", "стэйк", "стейк"), ("🥔", "potatoes", "пэтЭйтоуз", "картошка"),
+      ("🍷", "wine", "вайн", "вино"), ("🥂", "champagne", "шэмпЭйн", "шампанское"), ("🍺", "beer", "бИэ", "пиво"), ("🍰", "cake", "кейк", "торт"),
+      ("🧾", "the bill", "зэ бил", "счёт"), ("💳", "card", "кард", "карта"), ("😋", "delicious", "дилИшэс", "очень вкусно"), ("🌴", "on holiday", "он хОлидэй", "в отпуске")]
+
+L2 = dict(
+    id=2, title="Урок 2", subtitle="Чей? my, your, his, her, our, their",
+    videos=[dict(id="l2-grammar", kind="grammar", title="Грамматика: мой, твой, его, её", src="videos/l2-grammar.mp4", poster="videos/l2-grammar.jpg"),
+            dict(id="l2-words", kind="words", title="Слова: еда и ресторан", src="videos/l2-words.mp4", poster="videos/l2-words.jpg"),
+            dict(id="l2-story", kind="story", title="Мультик: Завтрак в ресторане", src="videos/l2-story.mp4", poster="videos/l2-story.jpg")],
+    words=words(W2),
+    exercises=[
+        dict(id="l2-pairs", type="choose", title="Кто → чей", topic="Притяжательные: пары", hint="I → my · you → your · he → his · she → her · we → our · they → their",
+             items=[ch("I → ___", ["my", "me", "your"], "my", say="I, my"), ch("you → ___", ["your", "you", "our"], "your", say="you, your"),
+                    ch("he → ___", ["her", "his", "he"], "his", say="he, his"), ch("she → ___", ["his", "she", "her"], "her", say="she, her"),
+                    ch("we → ___", ["our", "we", "their"], "our", say="we, our"), ch("they → ___", ["they", "their", "our"], "their", say="they, their")]),
+        dict(id="l2-fill", type="choose", title="Вставьте слово", topic="Притяжательные в предложении", hint="В английском нет слова «свой»: my, his, her…",
+             items=[ch("___ name is Tatiana.", ["My", "I", "Me"], "My", say="My name is Tatiana.", ru="Меня зовут Татьяна."),
+                    ch("What is ___ name?", ["you", "your", "yours"], "your", say="What is your name?", ru="Как вас зовут?"),
+                    ch("This is Valery. ___ wife is Tatiana.", ["Her", "His", "He"], "His", say="His wife is Tatiana.", ru="Это Валерий. Его жена Татьяна."),
+                    ch("This is Tatiana. ___ son is Yaroslav.", ["His", "Her", "She"], "Her", say="Her son is Yaroslav.", ru="Это Татьяна. Её сын Ярослав."),
+                    ch("___ room is big.", ["Our", "We", "Us"], "Our", say="Our room is big.", ru="Наш номер большой."),
+                    ch("I love ___ wife.", ["my", "his", "your"], "my", say="I love my wife.", ru="Я люблю свою жену."),
+                    ch("They are at ___ hotel.", ["they", "their", "our"], "their", say="They are at their hotel.", ru="Они в своём отеле."),
+                    ch("Valery, ___ card, please!", ["you", "your", "my"], "your", say="Valery, your card, please!", ru="Валерий, твою карту, пожалуйста!")]),
+        dict(id="l2-s", type="choose", title="Жена Валерия: 's", topic="Притяжательное 's", hint="жена Валерия = Valery's wife",
+             items=[ch("жена Валерия", ["Valery's wife", "wife Valery", "Valery wife's"], "Valery's wife", say="Valery's wife"),
+                    ch("сын Татьяны", ["son Tatiana", "Tatiana's son", "Tatianas son"], "Tatiana's son", say="Tatiana's son"),
+                    ch("имя моего сына", ["my son's name", "name my son", "my sons name's"], "my son's name", say="my son's name"),
+                    ch("друг Эммы", ["Emma's friend", "friend's Emma", "Emma friend"], "Emma's friend", say="Emma's friend")]),
+        dict(id="l2-build", type="build", title="Собери фразу", topic="Предложения с my, your…", hint="Кто/чей + am/is/are + что",
+             items=[bd("Меня зовут Татьяна.", "My name is Tatiana"), bd("Как вас зовут?", "What is your name"), bd("Наш номер большой.", "Our room is big"),
+                    bd("Я люблю свою жену.", "I love my wife"), bd("Её сын дома.", "Her son is at home"), bd("Его жена в отпуске.", "His wife is on holiday")]),
+        dict(id="l2-words", type="choose", title="Слова: еда", topic="Слова урока 2", hint="Выберите слово по-английски", items=word_quiz(W2[7:], 15)),
+        dict(id="l2-listen", type="listen", title="Послушай и выбери", topic="Аудирование", hint="Нажмите 🔊 и выберите, что прозвучало",
+             items=[ls("What is your name?", ["What is your name?", "What is his name?", "What is her name?"]), ls("My steak is delicious!", ["My steak is delicious!", "My cake is delicious!", "Your steak is delicious!"]),
+                    ls("The bill, please.", ["The bill, please.", "The menu, please.", "A beer, please."]), ls("Her son is at home.", ["Her son is at home.", "His son is at home.", "Her son is at work."]),
+                    ls("A glass of champagne, please!", ["A glass of champagne, please!", "A glass of wine, please!", "A cup of coffee, please!"]), ls("We are on holiday!", ["We are on holiday!", "We are at home!", "We are at work!"])]),
+        dict(id="l2-story", type="build", title="Фразы из мультика", topic="Фразы из мультика", hint="Как в ресторане",
+             items=[bd("Бокал шампанского, пожалуйста!", "A glass of champagne, please"), bd("Мы в отпуске!", "We are on holiday"),
+                    bd("Мой кофе просто кофе.", "My coffee is just coffee"), bd("Твою карту, пожалуйста!", "Your card, please"), bd("Счёт, пожалуйста!", "The bill, please")]),
+    ])
+
+LESSONS = [L0, L1, L2]

@@ -567,8 +567,8 @@
       {
        "q": "хлеб",
        "options": [
-        "eat",
         "bread",
+        "eat",
         "a child / children"
        ],
        "answer": "bread",
@@ -594,8 +594,8 @@
        "q": "яйцо",
        "options": [
         "tea",
-        "one",
-        "an egg"
+        "an egg",
+        "one"
        ],
        "answer": "an egg",
        "say": "an egg",
@@ -1406,8 +1406,8 @@
        "q": "мама",
        "options": [
         "friend",
-        "mother",
-        "father"
+        "father",
+        "mother"
        ],
        "answer": "mother",
        "say": "mother",
@@ -1471,8 +1471,8 @@
        "q": "жена",
        "options": [
         "room",
-        "wife",
-        "son"
+        "son",
+        "wife"
        ],
        "answer": "wife",
        "say": "wife",
@@ -1522,8 +1522,8 @@
       {
        "q": "счастливый",
        "options": [
-        "happy",
         "key",
+        "happy",
         "tired"
        ],
        "answer": "happy",
@@ -1548,8 +1548,8 @@
       {
        "q": "голодный",
        "options": [
-        "room",
         "hungry",
+        "room",
         "son"
        ],
        "answer": "hungry",
@@ -1695,21 +1695,811 @@
      ]
     }
    ]
+  },
+  {
+   "id": 2,
+   "title": "Урок 2",
+   "subtitle": "Чей? my, your, his, her, our, their",
+   "videos": [
+    {
+     "id": "l2-grammar",
+     "kind": "grammar",
+     "title": "Грамматика: мой, твой, его, её",
+     "src": "videos/l2-grammar.mp4",
+     "poster": "videos/l2-grammar.jpg"
+    },
+    {
+     "id": "l2-words",
+     "kind": "words",
+     "title": "Слова: еда и ресторан",
+     "src": "videos/l2-words.mp4",
+     "poster": "videos/l2-words.jpg"
+    },
+    {
+     "id": "l2-story",
+     "kind": "story",
+     "title": "Мультик: Завтрак в ресторане",
+     "src": "videos/l2-story.mp4",
+     "poster": "videos/l2-story.jpg"
+    }
+   ],
+   "words": [
+    {
+     "emoji": "🙋",
+     "en": "my",
+     "tr": "май",
+     "ru": "мой, моя"
+    },
+    {
+     "emoji": "👉",
+     "en": "your",
+     "tr": "ё",
+     "ru": "твой, ваш"
+    },
+    {
+     "emoji": "👨",
+     "en": "his",
+     "tr": "хиз",
+     "ru": "его"
+    },
+    {
+     "emoji": "👩",
+     "en": "her",
+     "tr": "хё",
+     "ru": "её"
+    },
+    {
+     "emoji": "👫",
+     "en": "our",
+     "tr": "Ауэ",
+     "ru": "наш"
+    },
+    {
+     "emoji": "👨‍👩‍👧",
+     "en": "their",
+     "tr": "зэа",
+     "ru": "их"
+    },
+    {
+     "emoji": "📛",
+     "en": "name",
+     "tr": "нэйм",
+     "ru": "имя"
+    },
+    {
+     "emoji": "📋",
+     "en": "menu",
+     "tr": "мЕнью",
+     "ru": "меню"
+    },
+    {
+     "emoji": "🍳",
+     "en": "breakfast",
+     "tr": "брЭкфэст",
+     "ru": "завтрак"
+    },
+    {
+     "emoji": "🍲",
+     "en": "soup",
+     "tr": "суп",
+     "ru": "суп"
+    },
+    {
+     "emoji": "🥗",
+     "en": "salad",
+     "tr": "сЭлэд",
+     "ru": "салат"
+    },
+    {
+     "emoji": "🐟",
+     "en": "fish",
+     "tr": "фиш",
+     "ru": "рыба"
+    },
+    {
+     "emoji": "🥩",
+     "en": "steak",
+     "tr": "стэйк",
+     "ru": "стейк"
+    },
+    {
+     "emoji": "🥔",
+     "en": "potatoes",
+     "tr": "пэтЭйтоуз",
+     "ru": "картошка"
+    },
+    {
+     "emoji": "🍷",
+     "en": "wine",
+     "tr": "вайн",
+     "ru": "вино"
+    },
+    {
+     "emoji": "🥂",
+     "en": "champagne",
+     "tr": "шэмпЭйн",
+     "ru": "шампанское"
+    },
+    {
+     "emoji": "🍺",
+     "en": "beer",
+     "tr": "бИэ",
+     "ru": "пиво"
+    },
+    {
+     "emoji": "🍰",
+     "en": "cake",
+     "tr": "кейк",
+     "ru": "торт"
+    },
+    {
+     "emoji": "🧾",
+     "en": "the bill",
+     "tr": "зэ бил",
+     "ru": "счёт"
+    },
+    {
+     "emoji": "💳",
+     "en": "card",
+     "tr": "кард",
+     "ru": "карта"
+    },
+    {
+     "emoji": "😋",
+     "en": "delicious",
+     "tr": "дилИшэс",
+     "ru": "очень вкусно"
+    },
+    {
+     "emoji": "🌴",
+     "en": "on holiday",
+     "tr": "он хОлидэй",
+     "ru": "в отпуске"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "l2-pairs",
+     "type": "choose",
+     "title": "Кто → чей",
+     "topic": "Притяжательные: пары",
+     "hint": "I → my · you → your · he → his · she → her · we → our · they → their",
+     "items": [
+      {
+       "q": "I → ___",
+       "options": [
+        "my",
+        "me",
+        "your"
+       ],
+       "answer": "my",
+       "say": "I, my",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "you → ___",
+       "options": [
+        "your",
+        "you",
+        "our"
+       ],
+       "answer": "your",
+       "say": "you, your",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "he → ___",
+       "options": [
+        "her",
+        "his",
+        "he"
+       ],
+       "answer": "his",
+       "say": "he, his",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "she → ___",
+       "options": [
+        "his",
+        "she",
+        "her"
+       ],
+       "answer": "her",
+       "say": "she, her",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "we → ___",
+       "options": [
+        "our",
+        "we",
+        "their"
+       ],
+       "answer": "our",
+       "say": "we, our",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "they → ___",
+       "options": [
+        "they",
+        "their",
+        "our"
+       ],
+       "answer": "their",
+       "say": "they, their",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      }
+     ]
+    },
+    {
+     "id": "l2-fill",
+     "type": "choose",
+     "title": "Вставьте слово",
+     "topic": "Притяжательные в предложении",
+     "hint": "В английском нет слова «свой»: my, his, her…",
+     "items": [
+      {
+       "q": "___ name is Tatiana.",
+       "options": [
+        "My",
+        "I",
+        "Me"
+       ],
+       "answer": "My",
+       "say": "My name is Tatiana.",
+       "ru": "Меня зовут Татьяна.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "What is ___ name?",
+       "options": [
+        "you",
+        "your",
+        "yours"
+       ],
+       "answer": "your",
+       "say": "What is your name?",
+       "ru": "Как вас зовут?",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "This is Valery. ___ wife is Tatiana.",
+       "options": [
+        "Her",
+        "His",
+        "He"
+       ],
+       "answer": "His",
+       "say": "His wife is Tatiana.",
+       "ru": "Это Валерий. Его жена Татьяна.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "This is Tatiana. ___ son is Yaroslav.",
+       "options": [
+        "His",
+        "Her",
+        "She"
+       ],
+       "answer": "Her",
+       "say": "Her son is Yaroslav.",
+       "ru": "Это Татьяна. Её сын Ярослав.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "___ room is big.",
+       "options": [
+        "Our",
+        "We",
+        "Us"
+       ],
+       "answer": "Our",
+       "say": "Our room is big.",
+       "ru": "Наш номер большой.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "I love ___ wife.",
+       "options": [
+        "my",
+        "his",
+        "your"
+       ],
+       "answer": "my",
+       "say": "I love my wife.",
+       "ru": "Я люблю свою жену.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "They are at ___ hotel.",
+       "options": [
+        "they",
+        "their",
+        "our"
+       ],
+       "answer": "their",
+       "say": "They are at their hotel.",
+       "ru": "Они в своём отеле.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "Valery, ___ card, please!",
+       "options": [
+        "you",
+        "your",
+        "my"
+       ],
+       "answer": "your",
+       "say": "Valery, your card, please!",
+       "ru": "Валерий, твою карту, пожалуйста!",
+       "emoji": null,
+       "why": null
+      }
+     ]
+    },
+    {
+     "id": "l2-s",
+     "type": "choose",
+     "title": "Жена Валерия: 's",
+     "topic": "Притяжательное 's",
+     "hint": "жена Валерия = Valery's wife",
+     "items": [
+      {
+       "q": "жена Валерия",
+       "options": [
+        "Valery's wife",
+        "wife Valery",
+        "Valery wife's"
+       ],
+       "answer": "Valery's wife",
+       "say": "Valery's wife",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "сын Татьяны",
+       "options": [
+        "son Tatiana",
+        "Tatiana's son",
+        "Tatianas son"
+       ],
+       "answer": "Tatiana's son",
+       "say": "Tatiana's son",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "имя моего сына",
+       "options": [
+        "my son's name",
+        "name my son",
+        "my sons name's"
+       ],
+       "answer": "my son's name",
+       "say": "my son's name",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "друг Эммы",
+       "options": [
+        "Emma's friend",
+        "friend's Emma",
+        "Emma friend"
+       ],
+       "answer": "Emma's friend",
+       "say": "Emma's friend",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      }
+     ]
+    },
+    {
+     "id": "l2-build",
+     "type": "build",
+     "title": "Собери фразу",
+     "topic": "Предложения с my, your…",
+     "hint": "Кто/чей + am/is/are + что",
+     "items": [
+      {
+       "ru": "Меня зовут Татьяна.",
+       "answer": "My name is Tatiana",
+       "say": "My name is Tatiana",
+       "extra": []
+      },
+      {
+       "ru": "Как вас зовут?",
+       "answer": "What is your name",
+       "say": "What is your name",
+       "extra": []
+      },
+      {
+       "ru": "Наш номер большой.",
+       "answer": "Our room is big",
+       "say": "Our room is big",
+       "extra": []
+      },
+      {
+       "ru": "Я люблю свою жену.",
+       "answer": "I love my wife",
+       "say": "I love my wife",
+       "extra": []
+      },
+      {
+       "ru": "Её сын дома.",
+       "answer": "Her son is at home",
+       "say": "Her son is at home",
+       "extra": []
+      },
+      {
+       "ru": "Его жена в отпуске.",
+       "answer": "His wife is on holiday",
+       "say": "His wife is on holiday",
+       "extra": []
+      }
+     ]
+    },
+    {
+     "id": "l2-words",
+     "type": "choose",
+     "title": "Слова: еда",
+     "topic": "Слова урока 2",
+     "hint": "Выберите слово по-английски",
+     "items": [
+      {
+       "q": "меню",
+       "options": [
+        "breakfast",
+        "menu",
+        "potatoes"
+       ],
+       "answer": "menu",
+       "say": "menu",
+       "ru": null,
+       "emoji": "📋",
+       "why": null
+      },
+      {
+       "q": "завтрак",
+       "options": [
+        "fish",
+        "beer",
+        "breakfast"
+       ],
+       "answer": "breakfast",
+       "say": "breakfast",
+       "ru": null,
+       "emoji": "🍳",
+       "why": null
+      },
+      {
+       "q": "суп",
+       "options": [
+        "soup",
+        "wine",
+        "card"
+       ],
+       "answer": "soup",
+       "say": "soup",
+       "ru": null,
+       "emoji": "🍲",
+       "why": null
+      },
+      {
+       "q": "салат",
+       "options": [
+        "cake",
+        "salad",
+        "menu"
+       ],
+       "answer": "salad",
+       "say": "salad",
+       "ru": null,
+       "emoji": "🥗",
+       "why": null
+      },
+      {
+       "q": "рыба",
+       "options": [
+        "fish",
+        "salad",
+        "delicious"
+       ],
+       "answer": "fish",
+       "say": "fish",
+       "ru": null,
+       "emoji": "🐟",
+       "why": null
+      },
+      {
+       "q": "стейк",
+       "options": [
+        "breakfast",
+        "steak",
+        "wine"
+       ],
+       "answer": "steak",
+       "say": "steak",
+       "ru": null,
+       "emoji": "🥩",
+       "why": null
+      },
+      {
+       "q": "картошка",
+       "options": [
+        "potatoes",
+        "cake",
+        "fish"
+       ],
+       "answer": "potatoes",
+       "say": "potatoes",
+       "ru": null,
+       "emoji": "🥔",
+       "why": null
+      },
+      {
+       "q": "вино",
+       "options": [
+        "wine",
+        "champagne",
+        "delicious"
+       ],
+       "answer": "wine",
+       "say": "wine",
+       "ru": null,
+       "emoji": "🍷",
+       "why": null
+      },
+      {
+       "q": "шампанское",
+       "options": [
+        "champagne",
+        "breakfast",
+        "the bill"
+       ],
+       "answer": "champagne",
+       "say": "champagne",
+       "ru": null,
+       "emoji": "🥂",
+       "why": null
+      },
+      {
+       "q": "пиво",
+       "options": [
+        "on holiday",
+        "fish",
+        "beer"
+       ],
+       "answer": "beer",
+       "say": "beer",
+       "ru": null,
+       "emoji": "🍺",
+       "why": null
+      },
+      {
+       "q": "торт",
+       "options": [
+        "cake",
+        "soup",
+        "wine"
+       ],
+       "answer": "cake",
+       "say": "cake",
+       "ru": null,
+       "emoji": "🍰",
+       "why": null
+      },
+      {
+       "q": "счёт",
+       "options": [
+        "steak",
+        "cake",
+        "the bill"
+       ],
+       "answer": "the bill",
+       "say": "the bill",
+       "ru": null,
+       "emoji": "🧾",
+       "why": null
+      },
+      {
+       "q": "карта",
+       "options": [
+        "card",
+        "on holiday",
+        "champagne"
+       ],
+       "answer": "card",
+       "say": "card",
+       "ru": null,
+       "emoji": "💳",
+       "why": null
+      },
+      {
+       "q": "очень вкусно",
+       "options": [
+        "delicious",
+        "the bill",
+        "soup"
+       ],
+       "answer": "delicious",
+       "say": "delicious",
+       "ru": null,
+       "emoji": "😋",
+       "why": null
+      },
+      {
+       "q": "в отпуске",
+       "options": [
+        "menu",
+        "steak",
+        "on holiday"
+       ],
+       "answer": "on holiday",
+       "say": "on holiday",
+       "ru": null,
+       "emoji": "🌴",
+       "why": null
+      }
+     ]
+    },
+    {
+     "id": "l2-listen",
+     "type": "listen",
+     "title": "Послушай и выбери",
+     "topic": "Аудирование",
+     "hint": "Нажмите 🔊 и выберите, что прозвучало",
+     "items": [
+      {
+       "say": "What is your name?",
+       "options": [
+        "What is your name?",
+        "What is his name?",
+        "What is her name?"
+       ],
+       "answer": "What is your name?",
+       "ru": null
+      },
+      {
+       "say": "My steak is delicious!",
+       "options": [
+        "My steak is delicious!",
+        "My cake is delicious!",
+        "Your steak is delicious!"
+       ],
+       "answer": "My steak is delicious!",
+       "ru": null
+      },
+      {
+       "say": "The bill, please.",
+       "options": [
+        "The bill, please.",
+        "The menu, please.",
+        "A beer, please."
+       ],
+       "answer": "The bill, please.",
+       "ru": null
+      },
+      {
+       "say": "Her son is at home.",
+       "options": [
+        "Her son is at home.",
+        "His son is at home.",
+        "Her son is at work."
+       ],
+       "answer": "Her son is at home.",
+       "ru": null
+      },
+      {
+       "say": "A glass of champagne, please!",
+       "options": [
+        "A glass of champagne, please!",
+        "A glass of wine, please!",
+        "A cup of coffee, please!"
+       ],
+       "answer": "A glass of champagne, please!",
+       "ru": null
+      },
+      {
+       "say": "We are on holiday!",
+       "options": [
+        "We are on holiday!",
+        "We are at home!",
+        "We are at work!"
+       ],
+       "answer": "We are on holiday!",
+       "ru": null
+      }
+     ]
+    },
+    {
+     "id": "l2-story",
+     "type": "build",
+     "title": "Фразы из мультика",
+     "topic": "Фразы из мультика",
+     "hint": "Как в ресторане",
+     "items": [
+      {
+       "ru": "Бокал шампанского, пожалуйста!",
+       "answer": "A glass of champagne, please",
+       "say": "A glass of champagne, please",
+       "extra": []
+      },
+      {
+       "ru": "Мы в отпуске!",
+       "answer": "We are on holiday",
+       "say": "We are on holiday",
+       "extra": []
+      },
+      {
+       "ru": "Мой кофе просто кофе.",
+       "answer": "My coffee is just coffee",
+       "say": "My coffee is just coffee",
+       "extra": []
+      },
+      {
+       "ru": "Твою карту, пожалуйста!",
+       "answer": "Your card, please",
+       "say": "Your card, please",
+       "extra": []
+      },
+      {
+       "ru": "Счёт, пожалуйста!",
+       "answer": "The bill, please",
+       "say": "The bill, please",
+       "extra": []
+      }
+     ]
+    }
+   ]
   }
  ],
  "audio": {
   "A coffee, please": "audio/c941d584dd.mp3",
   "A coffee, please!": "audio/d4aad08e44.mp3",
+  "A glass of champagne, please": "audio/bec484f02e.mp3",
+  "A glass of champagne, please!": "audio/9efcec0858.mp3",
   "A tea and two eggs": "audio/246ed46105.mp3",
   "An apple.": "audio/cde3d7a686.mp3",
   "Are you at home": "audio/1aaf9063a1.mp3",
   "Are you hungry?": "audio/c17691672e.mp3",
   "Close the window, please.": "audio/1ca3717b67.mp3",
+  "Emma's friend": "audio/854aa75e1b.mp3",
   "Five apples.": "audio/d34fb808c8.mp3",
   "He is not at home": "audio/45b0ddc896.mp3",
   "He is not at home.": "audio/e2ee2e1d1e.mp3",
   "He is not tired.": "audio/410dcf9a14.mp3",
   "He is tired.": "audio/c162e42501.mp3",
+  "Her son is Yaroslav.": "audio/8364616f81.mp3",
+  "Her son is at home": "audio/d6c2851f51.mp3",
+  "Her son is at home.": "audio/79b4e2b254.mp3",
+  "His wife is Tatiana.": "audio/9e2ece99e2.mp3",
+  "His wife is on holiday": "audio/bde2003342.mp3",
   "How are you?": "audio/04e35eb3e4.mp3",
   "I": "audio/dd7536794b.mp3",
   "I am a teacher.": "audio/92364fd3e6.mp3",
@@ -1727,38 +2517,58 @@
   "I like coffee": "audio/7dd9e1030b.mp3",
   "I like coffee.": "audio/b25dc14b85.mp3",
   "I love apple pie": "audio/2c4c3328d9.mp3",
+  "I love my wife": "audio/76cbe21fb7.mp3",
+  "I love my wife.": "audio/7f476a8c11.mp3",
+  "I, my": "audio/945195d6bb.mp3",
   "Is it a big room": "audio/78727ddea8.mp3",
   "Is she at home?": "audio/63cc24193a.mp3",
   "It is cold": "audio/a47cebe68e.mp3",
   "It is cold.": "audio/c5444b9208.mp3",
+  "My coffee is just coffee": "audio/3d14258614.mp3",
   "My husband drinks coffee": "audio/8d601674f3.mp3",
   "My mother is at work.": "audio/a7aabdab06.mp3",
+  "My name is Tatiana": "audio/6cc871955f.mp3",
+  "My name is Tatiana.": "audio/2df2409e37.mp3",
   "My son is at home.": "audio/87e06c3f47.mp3",
+  "My steak is delicious!": "audio/7695622883.mp3",
   "No, he isn't.": "audio/8df9199824.mp3",
   "Open the door, please.": "audio/274e9c16ce.mp3",
   "Open the door.": "audio/9d77a9b51b.mp3",
+  "Our room is big": "audio/1576ded333.mp3",
+  "Our room is big.": "audio/2e3854dd95.mp3",
   "She is a doctor.": "audio/f004b9994c.mp3",
   "She is a teacher": "audio/81573ff9b0.mp3",
   "She is a teacher.": "audio/3f42c27493.mp3",
   "Tatiana and Valery are from Russia.": "audio/1c80fd9054.mp3",
+  "Tatiana's son": "audio/dcab7f7f10.mp3",
   "Thank you very much": "audio/d903e64cbc.mp3",
+  "The bill, please": "audio/bc2fb7ff7d.mp3",
+  "The bill, please.": "audio/25fad04204.mp3",
   "The room is big.": "audio/9ebe55947a.mp3",
   "They are at home.": "audio/ec2892c4bc.mp3",
+  "They are at their hotel.": "audio/3c626791b7.mp3",
   "They are happy": "audio/a7178f66fe.mp3",
   "This is an apple.": "audio/b37820c8d3.mp3",
   "This is my wife": "audio/fb577e4f16.mp3",
   "This is my wife.": "audio/b2673e8bd7.mp3",
   "Two cups.": "audio/e1d52d4883.mp3",
+  "Valery's wife": "audio/b68de11b17.mp3",
+  "Valery, your card, please!": "audio/41c9444e87.mp3",
   "We are from Russia": "audio/ac634e89f4.mp3",
   "We are happy.": "audio/0d789b3741.mp3",
+  "We are on holiday": "audio/691b02b5d0.mp3",
+  "We are on holiday!": "audio/50aa776ec8.mp3",
   "We are tired": "audio/062bee44f4.mp3",
   "We are tired.": "audio/d38d55071b.mp3",
   "We are very tired": "audio/f786a68cdd.mp3",
   "We aren't busy.": "audio/ee417ec112.mp3",
   "We drink water": "audio/a452ceea20.mp3",
   "We love music": "audio/05745bf58a.mp3",
+  "What is your name": "audio/d42fab0e24.mp3",
+  "What is your name?": "audio/f6429fe0f1.mp3",
   "Yes, I am.": "audio/e7085ee481.mp3",
   "You are my friend.": "audio/4254f1e9df.mp3",
+  "Your card, please": "audio/e88a90b83c.mp3",
   "a book": "audio/e05f384d99.mp3",
   "a child / children": "audio/5c090d923f.mp3",
   "a cup": "audio/3cd10802c2.mp3",
@@ -1772,14 +2582,21 @@
   "an orange": "audio/819b017596.mp3",
   "at home": "audio/585d4ab2ef.mp3",
   "at work": "audio/b1e313c439.mp3",
+  "beer": "audio/3e1867f5ae.mp3",
   "bread": "audio/dba7b12a19.mp3",
+  "breakfast": "audio/835ef6c0b2.mp3",
+  "cake": "audio/a1b8585122.mp3",
+  "card": "audio/5dd2199ad6.mp3",
+  "champagne": "audio/5596efe53a.mp3",
   "coffee": "audio/24eb05d183.mp3",
   "cold": "audio/75e52a0ecf.mp3",
   "daughter": "audio/2b0cf95205.mp3",
+  "delicious": "audio/d9f4b96fcf.mp3",
   "doctor": "audio/f9f16d97c9.mp3",
   "drink": "audio/0b18a3d7b9.mp3",
   "eat": "audio/9a97eda6d8.mp3",
   "father": "audio/0de959beaa.mp3",
+  "fish": "audio/83e4a96aed.mp3",
   "five": "audio/30056e1cab.mp3",
   "five apples": "audio/ee58b98d7f.mp3",
   "four": "audio/8cbad96ace.mp3",
@@ -1788,22 +2605,39 @@
   "from Russia": "audio/2f40e92bf7.mp3",
   "happy": "audio/56ab24c15b.mp3",
   "he": "audio/6f96cfdfe5.mp3",
+  "he, his": "audio/ae2b237d55.mp3",
+  "her": "audio/a43b4caa46.mp3",
+  "his": "audio/65b50b04a6.mp3",
   "hungry": "audio/a6e43300cd.mp3",
   "husband": "audio/a2d4100de5.mp3",
   "it": "audio/0d149b90e7.mp3",
   "key": "audio/3c6e0b8a9c.mp3",
   "like": "audio/be1ab1632e.mp3",
+  "menu": "audio/8d6ab84ca2.mp3",
   "milk": "audio/ecbdb882ae.mp3",
   "mother": "audio/6ee6a213cb.mp3",
   "music": "audio/18d6769919.mp3",
+  "my": "audio/6864f389d9.mp3",
+  "my son's name": "audio/257ea6a87f.mp3",
+  "name": "audio/b068931cc4.mp3",
+  "on holiday": "audio/77aa795a41.mp3",
   "one": "audio/f97c5d2994.mp3",
+  "our": "audio/162e31afc5.mp3",
+  "potatoes": "audio/e1a1f0be30.mp3",
   "room": "audio/fef2576d54.mp3",
+  "salad": "audio/c2e055acd7.mp3",
   "she": "audio/9eb0d040ef.mp3",
+  "she, her": "audio/2c45963d8c.mp3",
   "son": "audio/498d3c6bfa.mp3",
+  "soup": "audio/98a5f537c4.mp3",
+  "steak": "audio/35e244830b.mp3",
   "tea": "audio/7239ea2b5d.mp3",
   "teacher": "audio/8d78838543.mp3",
+  "the bill": "audio/4e84fdf726.mp3",
   "the door": "audio/8949f1678c.mp3",
+  "their": "audio/0e66be14b8.mp3",
   "they": "audio/2bb3d86d95.mp3",
+  "they, their": "audio/1de3d550bc.mp3",
   "three": "audio/35d6d33467.mp3",
   "three books": "audio/817d7016cd.mp3",
   "tired": "audio/287f44f35e.mp3",
@@ -1815,7 +2649,11 @@
   "view": "audio/1bda80f2be.mp3",
   "water": "audio/9460370bb0.mp3",
   "we": "audio/ff1ccf57e9.mp3",
+  "we, our": "audio/b708c38a99.mp3",
   "wife": "audio/bb4694a26a.mp3",
-  "you": "audio/639bae9ac6.mp3"
+  "wine": "audio/3f206bd2d4.mp3",
+  "you": "audio/639bae9ac6.mp3",
+  "you, your": "audio/846998286d.mp3",
+  "your": "audio/62cc0b4ebb.mp3"
  }
 }

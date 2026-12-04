@@ -221,7 +221,12 @@ function stats() {
 }
 
 function profile() {
-  shell(`<div class="h">Профиль</div><div class="card"><div class="emo">👋</div><div class="q">${PROFILES[me].name}</div><div class="row"><button class="btn" id="sw">Сменить человека</button></div></div>`, "home");
+  shell(`<div class="h">Профиль</div><div class="card"><div class="emo">👋</div><div class="q">${PROFILES[me].name}</div><div class="row"><button class="btn" id="sw">Сменить человека</button></div><div class="row"><button class="btn ghost" id="rs">Начать заново</button></div><div class="fb" id="rsfb"></div></div>`, "home");
+  let armed = false;
+  document.getElementById("rs").onclick = () => {
+    if (!armed) { armed = true; document.getElementById("rsfb").textContent = "Весь прогресс " + PROFILES[me].name + " на этом телефоне сотрётся. Нажмите ещё раз, чтобы подтвердить."; return; }
+    ls.set("efp-" + me, null); try { localStorage.removeItem("efp-" + me); } catch (e) {} toast("Прогресс обнулён"); location.hash = "home"; route();
+  };
   document.getElementById("sw").onclick = () => { ls.set("efp-profile", null); me = null; location.hash = ""; pick(); };
 }
 
@@ -262,6 +267,12 @@ document.addEventListener("click", e => {
   if (t.id === "chk" && !run.answered) { const given = run.built.map(x => x.w).join(" "); return answer(given === cur.it.answer, given, cur.it.answer + cur.it._q); }
 });
 
+try {
+  if (window.RESET_TOKEN && localStorage.getItem("efp-reset") !== window.RESET_TOKEN) {
+    Object.keys(localStorage).filter(k => k.startsWith("efp-")).forEach(k => localStorage.removeItem(k));
+    localStorage.setItem("efp-reset", window.RESET_TOKEN);
+  }
+} catch (e) {}
 fetch("data/lessons.json?v=" + Date.now()).then(r => r.json()).then(d => { DATA = d; me = ls.get("efp-profile", null); if (me && !PROFILES[me]) me = null; route(); flush(); })
   .catch(() => { app.innerHTML = '<div class="pick"><h1>Нет связи</h1><p>Не удалось загрузить уроки. Проверьте интернет и обновите страницу.</p></div>'; });
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});

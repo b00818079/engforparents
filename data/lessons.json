@@ -1,0 +1,1821 @@
+{
+ "version": 1,
+ "lessons": [
+  {
+   "id": 0,
+   "title": "Урок 0",
+   "subtitle": "Фундамент: порядок слов, a/an/the, много",
+   "videos": [
+    {
+     "id": "l0-grammar",
+     "kind": "grammar",
+     "title": "Грамматика с Иваном и Эммой",
+     "src": "videos/l0-grammar.mp4",
+     "poster": "videos/l0-grammar.jpg"
+    },
+    {
+     "id": "l0-words",
+     "kind": "words",
+     "title": "Слова: на кухне",
+     "src": "videos/l0-words.mp4",
+     "poster": "videos/l0-words.jpg"
+    },
+    {
+     "id": "l0-story",
+     "kind": "story",
+     "title": "Мультик: Кафе в аэропорту",
+     "src": "videos/l0-story.mp4",
+     "poster": "videos/l0-story.jpg"
+    }
+   ],
+   "words": [
+    {
+     "emoji": "🍵",
+     "en": "tea",
+     "tr": "ти",
+     "ru": "чай"
+    },
+    {
+     "emoji": "☕",
+     "en": "coffee",
+     "tr": "кОфи",
+     "ru": "кофе"
+    },
+    {
+     "emoji": "💧",
+     "en": "water",
+     "tr": "уОтэ",
+     "ru": "вода"
+    },
+    {
+     "emoji": "🥛",
+     "en": "milk",
+     "tr": "милк",
+     "ru": "молоко"
+    },
+    {
+     "emoji": "🍞",
+     "en": "bread",
+     "tr": "брэд",
+     "ru": "хлеб"
+    },
+    {
+     "emoji": "🍎",
+     "en": "an apple",
+     "tr": "эн Эпл",
+     "ru": "яблоко"
+    },
+    {
+     "emoji": "🥚",
+     "en": "an egg",
+     "tr": "эн эг",
+     "ru": "яйцо"
+    },
+    {
+     "emoji": "🍽️",
+     "en": "a plate",
+     "tr": "э плэйт",
+     "ru": "тарелка"
+    },
+    {
+     "emoji": "☕",
+     "en": "a cup",
+     "tr": "э кап",
+     "ru": "чашка"
+    },
+    {
+     "emoji": "📖",
+     "en": "a book",
+     "tr": "э бук",
+     "ru": "книга"
+    },
+    {
+     "emoji": "📱",
+     "en": "a phone",
+     "tr": "э фоун",
+     "ru": "телефон"
+    },
+    {
+     "emoji": "🚪",
+     "en": "the door",
+     "tr": "зэ дор",
+     "ru": "дверь"
+    },
+    {
+     "emoji": "🥤",
+     "en": "drink",
+     "tr": "дринк",
+     "ru": "пить"
+    },
+    {
+     "emoji": "🍴",
+     "en": "eat",
+     "tr": "ит",
+     "ru": "есть (кушать)"
+    },
+    {
+     "emoji": "❤️",
+     "en": "like",
+     "tr": "лайк",
+     "ru": "любить, нравиться"
+    },
+    {
+     "emoji": "🎵",
+     "en": "music",
+     "tr": "мьЮзик",
+     "ru": "музыка"
+    },
+    {
+     "emoji": "👨",
+     "en": "a man / men",
+     "tr": "мэн / мэн",
+     "ru": "мужчина / мужчины"
+    },
+    {
+     "emoji": "👩",
+     "en": "a woman / women",
+     "tr": "вУмэн / вИмин",
+     "ru": "женщина / женщины"
+    },
+    {
+     "emoji": "🧒",
+     "en": "a child / children",
+     "tr": "чайлд / чИлдрэн",
+     "ru": "ребёнок / дети"
+    },
+    {
+     "emoji": "1️⃣",
+     "en": "one",
+     "tr": "уан",
+     "ru": "один"
+    },
+    {
+     "emoji": "2️⃣",
+     "en": "two",
+     "tr": "ту",
+     "ru": "два"
+    },
+    {
+     "emoji": "3️⃣",
+     "en": "three",
+     "tr": "сри",
+     "ru": "три"
+    },
+    {
+     "emoji": "4️⃣",
+     "en": "four",
+     "tr": "фо",
+     "ru": "четыре"
+    },
+    {
+     "emoji": "5️⃣",
+     "en": "five",
+     "tr": "файв",
+     "ru": "пять"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "l0-order",
+     "type": "build",
+     "title": "Порядок слов",
+     "topic": "Порядок слов",
+     "hint": "Кто → делает → что",
+     "items": [
+      {
+       "ru": "Я люблю кофе.",
+       "answer": "I like coffee",
+       "say": "I like coffee",
+       "extra": []
+      },
+      {
+       "ru": "Мы любим музыку.",
+       "answer": "We love music",
+       "say": "We love music",
+       "extra": []
+      },
+      {
+       "ru": "Я пью чай.",
+       "answer": "I drink tea",
+       "say": "I drink tea",
+       "extra": []
+      },
+      {
+       "ru": "Я ем хлеб.",
+       "answer": "I eat bread",
+       "say": "I eat bread",
+       "extra": []
+      },
+      {
+       "ru": "Мой муж пьёт кофе.",
+       "answer": "My husband drinks coffee",
+       "say": "My husband drinks coffee",
+       "extra": []
+      },
+      {
+       "ru": "Мы пьём воду.",
+       "answer": "We drink water",
+       "say": "We drink water",
+       "extra": []
+      },
+      {
+       "ru": "Я люблю яблоки.",
+       "answer": "I like apples",
+       "say": "I like apples",
+       "extra": []
+      }
+     ]
+    },
+    {
+     "id": "l0-a-an",
+     "type": "choose",
+     "title": "a или an?",
+     "topic": "Артикли a / an",
+     "hint": "an перед гласной: an apple",
+     "items": [
+      {
+       "q": "___ apple 🍎",
+       "options": [
+        "a",
+        "an"
+       ],
+       "answer": "an",
+       "say": "an apple",
+       "ru": "яблоко",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "___ cup ☕",
+       "options": [
+        "a",
+        "an"
+       ],
+       "answer": "a",
+       "say": "a cup",
+       "ru": "чашка",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "___ book 📖",
+       "options": [
+        "a",
+        "an"
+       ],
+       "answer": "a",
+       "say": "a book",
+       "ru": "книга",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "___ egg 🥚",
+       "options": [
+        "a",
+        "an"
+       ],
+       "answer": "an",
+       "say": "an egg",
+       "ru": "яйцо",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "___ orange 🍊",
+       "options": [
+        "a",
+        "an"
+       ],
+       "answer": "an",
+       "say": "an orange",
+       "ru": "апельсин",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "___ phone 📱",
+       "options": [
+        "a",
+        "an"
+       ],
+       "answer": "a",
+       "say": "a phone",
+       "ru": "телефон",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "___ plate 🍽️",
+       "options": [
+        "a",
+        "an"
+       ],
+       "answer": "a",
+       "say": "a plate",
+       "ru": "тарелка",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "___ apple pie 🥧",
+       "options": [
+        "a",
+        "an"
+       ],
+       "answer": "an",
+       "say": "an apple pie",
+       "ru": "яблочный пирог",
+       "emoji": null,
+       "why": null
+      }
+     ]
+    },
+    {
+     "id": "l0-the",
+     "type": "choose",
+     "title": "a, an или the?",
+     "topic": "Артикли the",
+     "hint": "the = тот самый, понятно какой",
+     "items": [
+      {
+       "q": "Open ___ door, please. 🚪",
+       "options": [
+        "a",
+        "an",
+        "the"
+       ],
+       "answer": "the",
+       "say": "Open the door, please.",
+       "ru": "Откройте дверь, пожалуйста.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "This is ___ apple.",
+       "options": [
+        "a",
+        "an",
+        "the"
+       ],
+       "answer": "an",
+       "say": "This is an apple.",
+       "ru": "Это яблоко.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "Close ___ window, please. 🪟",
+       "options": [
+        "a",
+        "an",
+        "the"
+       ],
+       "answer": "the",
+       "say": "Close the window, please.",
+       "ru": "Закройте окно, пожалуйста.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "I have ___ book.",
+       "options": [
+        "a",
+        "an",
+        "the"
+       ],
+       "answer": "a",
+       "say": "I have a book.",
+       "ru": "У меня есть книга.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "___ coffee, please! ☕",
+       "options": [
+        "A",
+        "An",
+        "The"
+       ],
+       "answer": "A",
+       "say": "A coffee, please!",
+       "ru": "Кофе, пожалуйста!",
+       "emoji": null,
+       "why": null
+      }
+     ]
+    },
+    {
+     "id": "l0-plural",
+     "type": "choose",
+     "title": "Один и много",
+     "topic": "Множественное число",
+     "hint": "Обычно + s; исключения: men, women, children",
+     "items": [
+      {
+       "q": "one cup → two ___",
+       "options": [
+        "cups",
+        "cup",
+        "a cups"
+       ],
+       "answer": "cups",
+       "say": "two cups",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "one apple → five ___",
+       "options": [
+        "apples",
+        "apple",
+        "an apples"
+       ],
+       "answer": "apples",
+       "say": "five apples",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "one book → three ___",
+       "options": [
+        "book",
+        "books",
+        "bookes"
+       ],
+       "answer": "books",
+       "say": "three books",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "a man → two ___",
+       "options": [
+        "mans",
+        "men",
+        "mens"
+       ],
+       "answer": "men",
+       "say": "two men",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "a woman → two ___",
+       "options": [
+        "women",
+        "womans",
+        "woman"
+       ],
+       "answer": "women",
+       "say": "two women",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "a child → two ___",
+       "options": [
+        "childs",
+        "children",
+        "child"
+       ],
+       "answer": "children",
+       "say": "two children",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "one egg → four ___",
+       "options": [
+        "eggs",
+        "egg",
+        "an eggs"
+       ],
+       "answer": "eggs",
+       "say": "four eggs",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      }
+     ]
+    },
+    {
+     "id": "l0-words",
+     "type": "choose",
+     "title": "Слова урока",
+     "topic": "Слова урока 0",
+     "hint": "Выберите слово по-английски",
+     "items": [
+      {
+       "q": "чай",
+       "options": [
+        "an egg",
+        "coffee",
+        "tea"
+       ],
+       "answer": "tea",
+       "say": "tea",
+       "ru": null,
+       "emoji": "🍵",
+       "why": null
+      },
+      {
+       "q": "кофе",
+       "options": [
+        "bread",
+        "coffee",
+        "a book"
+       ],
+       "answer": "coffee",
+       "say": "coffee",
+       "ru": null,
+       "emoji": "☕",
+       "why": null
+      },
+      {
+       "q": "вода",
+       "options": [
+        "a plate",
+        "water",
+        "drink"
+       ],
+       "answer": "water",
+       "say": "water",
+       "ru": null,
+       "emoji": "💧",
+       "why": null
+      },
+      {
+       "q": "молоко",
+       "options": [
+        "music",
+        "milk",
+        "a phone"
+       ],
+       "answer": "milk",
+       "say": "milk",
+       "ru": null,
+       "emoji": "🥛",
+       "why": null
+      },
+      {
+       "q": "хлеб",
+       "options": [
+        "eat",
+        "bread",
+        "a child / children"
+       ],
+       "answer": "bread",
+       "say": "bread",
+       "ru": null,
+       "emoji": "🍞",
+       "why": null
+      },
+      {
+       "q": "яблоко",
+       "options": [
+        "three",
+        "an apple",
+        "a man / men"
+       ],
+       "answer": "an apple",
+       "say": "an apple",
+       "ru": null,
+       "emoji": "🍎",
+       "why": null
+      },
+      {
+       "q": "яйцо",
+       "options": [
+        "tea",
+        "one",
+        "an egg"
+       ],
+       "answer": "an egg",
+       "say": "an egg",
+       "ru": null,
+       "emoji": "🥚",
+       "why": null
+      },
+      {
+       "q": "тарелка",
+       "options": [
+        "milk",
+        "four",
+        "a plate"
+       ],
+       "answer": "a plate",
+       "say": "a plate",
+       "ru": null,
+       "emoji": "🍽️",
+       "why": null
+      },
+      {
+       "q": "чашка",
+       "options": [
+        "an egg",
+        "coffee",
+        "a cup"
+       ],
+       "answer": "a cup",
+       "say": "a cup",
+       "ru": null,
+       "emoji": "☕",
+       "why": null
+      },
+      {
+       "q": "книга",
+       "options": [
+        "bread",
+        "a phone",
+        "a book"
+       ],
+       "answer": "a book",
+       "say": "a book",
+       "ru": null,
+       "emoji": "📖",
+       "why": null
+      },
+      {
+       "q": "телефон",
+       "options": [
+        "a plate",
+        "eat",
+        "a phone"
+       ],
+       "answer": "a phone",
+       "say": "a phone",
+       "ru": null,
+       "emoji": "📱",
+       "why": null
+      },
+      {
+       "q": "дверь",
+       "options": [
+        "the door",
+        "a man / men",
+        "a phone"
+       ],
+       "answer": "the door",
+       "say": "the door",
+       "ru": null,
+       "emoji": "🚪",
+       "why": null
+      }
+     ]
+    },
+    {
+     "id": "l0-listen",
+     "type": "listen",
+     "title": "Послушай и выбери",
+     "topic": "Аудирование",
+     "hint": "Нажмите 🔊 и выберите, что прозвучало",
+     "items": [
+      {
+       "say": "I like coffee.",
+       "options": [
+        "I like coffee.",
+        "I like tea.",
+        "We like coffee."
+       ],
+       "answer": "I like coffee.",
+       "ru": null
+      },
+      {
+       "say": "Two cups.",
+       "options": [
+        "Two cups.",
+        "A cup.",
+        "Three cups."
+       ],
+       "answer": "Two cups.",
+       "ru": null
+      },
+      {
+       "say": "Open the door.",
+       "options": [
+        "Open the door.",
+        "Open a book.",
+        "Close the door."
+       ],
+       "answer": "Open the door.",
+       "ru": null
+      },
+      {
+       "say": "An apple.",
+       "options": [
+        "An apple.",
+        "An egg.",
+        "A plate."
+       ],
+       "answer": "An apple.",
+       "ru": null
+      },
+      {
+       "say": "I drink water.",
+       "options": [
+        "I drink water.",
+        "I drink milk.",
+        "I eat bread."
+       ],
+       "answer": "I drink water.",
+       "ru": null
+      },
+      {
+       "say": "Five apples.",
+       "options": [
+        "Five apples.",
+        "Four eggs.",
+        "Five eggs."
+       ],
+       "answer": "Five apples.",
+       "ru": null
+      }
+     ]
+    },
+    {
+     "id": "l0-story",
+     "type": "build",
+     "title": "Фразы из мультика",
+     "topic": "Фразы из мультика",
+     "hint": "Как в кафе в аэропорту",
+     "items": [
+      {
+       "ru": "Кофе, пожалуйста.",
+       "answer": "A coffee, please",
+       "say": "A coffee, please",
+       "extra": []
+      },
+      {
+       "ru": "Чай и два яйца.",
+       "answer": "A tea and two eggs",
+       "say": "A tea and two eggs",
+       "extra": []
+      },
+      {
+       "ru": "Я люблю яблочный пирог!",
+       "answer": "I love apple pie",
+       "say": "I love apple pie",
+       "extra": []
+      },
+      {
+       "ru": "Большое спасибо!",
+       "answer": "Thank you very much",
+       "say": "Thank you very much",
+       "extra": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "title": "Урок 1",
+   "subtitle": "Глагол to be: am, is, are",
+   "videos": [
+    {
+     "id": "l1-grammar",
+     "kind": "grammar",
+     "title": "Грамматика: am, is, are",
+     "src": "videos/l1-grammar.mp4",
+     "poster": "videos/l1-grammar.jpg"
+    },
+    {
+     "id": "l1-words",
+     "kind": "words",
+     "title": "Слова: семья и люди",
+     "src": "videos/l1-words.mp4",
+     "poster": "videos/l1-words.jpg"
+    },
+    {
+     "id": "l1-story",
+     "kind": "story",
+     "title": "Мультик: Отель",
+     "src": "videos/l1-story.mp4",
+     "poster": "videos/l1-story.jpg"
+    }
+   ],
+   "words": [
+    {
+     "emoji": "🙋",
+     "en": "I",
+     "tr": "ай",
+     "ru": "я"
+    },
+    {
+     "emoji": "👉",
+     "en": "you",
+     "tr": "ю",
+     "ru": "ты, вы"
+    },
+    {
+     "emoji": "👨",
+     "en": "he",
+     "tr": "хи",
+     "ru": "он"
+    },
+    {
+     "emoji": "👩",
+     "en": "she",
+     "tr": "ши",
+     "ru": "она"
+    },
+    {
+     "emoji": "🐱",
+     "en": "it",
+     "tr": "ит",
+     "ru": "оно, это"
+    },
+    {
+     "emoji": "👫",
+     "en": "we",
+     "tr": "уи",
+     "ru": "мы"
+    },
+    {
+     "emoji": "👨‍👩‍👧",
+     "en": "they",
+     "tr": "зэй",
+     "ru": "они"
+    },
+    {
+     "emoji": "👩",
+     "en": "mother",
+     "tr": "мАзэ",
+     "ru": "мама"
+    },
+    {
+     "emoji": "👨",
+     "en": "father",
+     "tr": "фАзэ",
+     "ru": "папа"
+    },
+    {
+     "emoji": "👦",
+     "en": "son",
+     "tr": "сан",
+     "ru": "сын"
+    },
+    {
+     "emoji": "👧",
+     "en": "daughter",
+     "tr": "дОтэ",
+     "ru": "дочь"
+    },
+    {
+     "emoji": "🤵",
+     "en": "husband",
+     "tr": "хАзбэнд",
+     "ru": "муж"
+    },
+    {
+     "emoji": "👰",
+     "en": "wife",
+     "tr": "вайф",
+     "ru": "жена"
+    },
+    {
+     "emoji": "🤗",
+     "en": "friend",
+     "tr": "фрэнд",
+     "ru": "друг, подруга"
+    },
+    {
+     "emoji": "👩‍🏫",
+     "en": "teacher",
+     "tr": "тИчэ",
+     "ru": "учитель"
+    },
+    {
+     "emoji": "👨‍⚕️",
+     "en": "doctor",
+     "tr": "дОктэ",
+     "ru": "врач"
+    },
+    {
+     "emoji": "😊",
+     "en": "happy",
+     "tr": "хЭппи",
+     "ru": "счастливый"
+    },
+    {
+     "emoji": "😴",
+     "en": "tired",
+     "tr": "тАйэд",
+     "ru": "уставший"
+    },
+    {
+     "emoji": "😋",
+     "en": "hungry",
+     "tr": "хАнгри",
+     "ru": "голодный"
+    },
+    {
+     "emoji": "🏠",
+     "en": "at home",
+     "tr": "эт хОум",
+     "ru": "дома"
+    },
+    {
+     "emoji": "🏢",
+     "en": "at work",
+     "tr": "эт уЁк",
+     "ru": "на работе"
+    },
+    {
+     "emoji": "🥶",
+     "en": "cold",
+     "tr": "кОулд",
+     "ru": "холодно, холодный"
+    },
+    {
+     "emoji": "🔑",
+     "en": "key",
+     "tr": "ки",
+     "ru": "ключ"
+    },
+    {
+     "emoji": "🛏️",
+     "en": "room",
+     "tr": "рум",
+     "ru": "комната, номер"
+    },
+    {
+     "emoji": "🌅",
+     "en": "view",
+     "tr": "вью",
+     "ru": "вид"
+    },
+    {
+     "emoji": "🇷🇺",
+     "en": "from Russia",
+     "tr": "фром рАша",
+     "ru": "из России"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "l1-pron",
+     "type": "choose",
+     "title": "Кто? Местоимения",
+     "topic": "Местоимения",
+     "hint": "I, you, he, she, it, we, they",
+     "items": [
+      {
+       "q": "я",
+       "options": [
+        "I",
+        "he",
+        "we"
+       ],
+       "answer": "I",
+       "say": "I",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "он",
+       "options": [
+        "she",
+        "he",
+        "it"
+       ],
+       "answer": "he",
+       "say": "he",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "она",
+       "options": [
+        "she",
+        "he",
+        "they"
+       ],
+       "answer": "she",
+       "say": "she",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "мы",
+       "options": [
+        "they",
+        "you",
+        "we"
+       ],
+       "answer": "we",
+       "say": "we",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "они",
+       "options": [
+        "we",
+        "they",
+        "he"
+       ],
+       "answer": "they",
+       "say": "they",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "ты, вы",
+       "options": [
+        "I",
+        "you",
+        "it"
+       ],
+       "answer": "you",
+       "say": "you",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "оно (кошка, погода)",
+       "options": [
+        "it",
+        "he",
+        "she"
+       ],
+       "answer": "it",
+       "say": "it",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      }
+     ]
+    },
+    {
+     "id": "l1-be",
+     "type": "choose",
+     "title": "am, is или are?",
+     "topic": "am / is / are",
+     "hint": "I → am · он, она, оно → is · ты, мы, они → are",
+     "items": [
+      {
+       "q": "I ___ a teacher.",
+       "options": [
+        "am",
+        "is",
+        "are"
+       ],
+       "answer": "am",
+       "say": "I am a teacher.",
+       "ru": "Я учитель.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "She ___ a doctor.",
+       "options": [
+        "am",
+        "is",
+        "are"
+       ],
+       "answer": "is",
+       "say": "She is a doctor.",
+       "ru": "Она врач.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "We ___ happy.",
+       "options": [
+        "am",
+        "is",
+        "are"
+       ],
+       "answer": "are",
+       "say": "We are happy.",
+       "ru": "Мы счастливы.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "He ___ tired.",
+       "options": [
+        "am",
+        "is",
+        "are"
+       ],
+       "answer": "is",
+       "say": "He is tired.",
+       "ru": "Он устал.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "They ___ at home.",
+       "options": [
+        "am",
+        "is",
+        "are"
+       ],
+       "answer": "are",
+       "say": "They are at home.",
+       "ru": "Они дома.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "You ___ my friend.",
+       "options": [
+        "am",
+        "is",
+        "are"
+       ],
+       "answer": "are",
+       "say": "You are my friend.",
+       "ru": "Ты мой друг.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "It ___ cold.",
+       "options": [
+        "am",
+        "is",
+        "are"
+       ],
+       "answer": "is",
+       "say": "It is cold.",
+       "ru": "Холодно.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "I ___ hungry.",
+       "options": [
+        "am",
+        "is",
+        "are"
+       ],
+       "answer": "am",
+       "say": "I am hungry.",
+       "ru": "Я голоден.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "My mother ___ at work.",
+       "options": [
+        "am",
+        "is",
+        "are"
+       ],
+       "answer": "is",
+       "say": "My mother is at work.",
+       "ru": "Мама на работе.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "Tatiana and Valery ___ from Russia.",
+       "options": [
+        "am",
+        "is",
+        "are"
+       ],
+       "answer": "are",
+       "say": "Tatiana and Valery are from Russia.",
+       "ru": "Татьяна и Валерий из России.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "My son ___ at home.",
+       "options": [
+        "am",
+        "is",
+        "are"
+       ],
+       "answer": "is",
+       "say": "My son is at home.",
+       "ru": "Мой сын дома.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "The room ___ big.",
+       "options": [
+        "am",
+        "is",
+        "are"
+       ],
+       "answer": "is",
+       "say": "The room is big.",
+       "ru": "Номер большой.",
+       "emoji": null,
+       "why": null
+      }
+     ]
+    },
+    {
+     "id": "l1-build",
+     "type": "build",
+     "title": "Собери фразу",
+     "topic": "Предложения с to be",
+     "hint": "Кто + am/is/are + что/где",
+     "items": [
+      {
+       "ru": "Я дома.",
+       "answer": "I am at home",
+       "say": "I am at home",
+       "extra": []
+      },
+      {
+       "ru": "Она учитель.",
+       "answer": "She is a teacher",
+       "say": "She is a teacher",
+       "extra": []
+      },
+      {
+       "ru": "Мы устали.",
+       "answer": "We are tired",
+       "say": "We are tired",
+       "extra": []
+      },
+      {
+       "ru": "Он не дома.",
+       "answer": "He is not at home",
+       "say": "He is not at home",
+       "extra": []
+      },
+      {
+       "ru": "Они счастливы.",
+       "answer": "They are happy",
+       "say": "They are happy",
+       "extra": []
+      },
+      {
+       "ru": "Ты дома?",
+       "answer": "Are you at home",
+       "say": "Are you at home",
+       "extra": []
+      },
+      {
+       "ru": "Холодно.",
+       "answer": "It is cold",
+       "say": "It is cold",
+       "extra": []
+      },
+      {
+       "ru": "Я не устала.",
+       "answer": "I am not tired",
+       "say": "I am not tired",
+       "extra": []
+      }
+     ]
+    },
+    {
+     "id": "l1-negq",
+     "type": "choose",
+     "title": "«Нет» и вопрос",
+     "topic": "Отрицание и вопрос",
+     "hint": "not после am/is/are; в вопросе связка впереди",
+     "items": [
+      {
+       "q": "Сделайте «нет»: He is tired.",
+       "options": [
+        "He is not tired.",
+        "He not is tired.",
+        "He tired not."
+       ],
+       "answer": "He is not tired.",
+       "say": "He is not tired.",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "Сделайте вопрос: You are hungry.",
+       "options": [
+        "Are you hungry?",
+        "You are hungry?",
+        "Hungry you are?"
+       ],
+       "answer": "Are you hungry?",
+       "say": "Are you hungry?",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "Сделайте «нет»: I am a doctor.",
+       "options": [
+        "I am not a doctor.",
+        "I not am a doctor.",
+        "I amn't a doctor."
+       ],
+       "answer": "I am not a doctor.",
+       "say": "I am not a doctor.",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "Сделайте вопрос: She is at home.",
+       "options": [
+        "Is she at home?",
+        "She is at home?",
+        "Does she at home?"
+       ],
+       "answer": "Is she at home?",
+       "say": "Is she at home?",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "Сделайте «нет»: We are busy.",
+       "options": [
+        "We aren't busy.",
+        "We isn't busy.",
+        "We not busy."
+       ],
+       "answer": "We aren't busy.",
+       "say": "We aren't busy.",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "Ответьте «да»: Are you tired?",
+       "options": [
+        "Yes, I am.",
+        "Yes, I is.",
+        "Yes, you am."
+       ],
+       "answer": "Yes, I am.",
+       "say": "Yes, I am.",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "Ответьте «нет»: Is he at home?",
+       "options": [
+        "No, he isn't.",
+        "No, he aren't.",
+        "No, he not."
+       ],
+       "answer": "No, he isn't.",
+       "say": "No, he isn't.",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "Как дела?",
+       "options": [
+        "How are you?",
+        "How is you?",
+        "How you are?"
+       ],
+       "answer": "How are you?",
+       "say": "How are you?",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      }
+     ]
+    },
+    {
+     "id": "l1-words",
+     "type": "choose",
+     "title": "Слова урока",
+     "topic": "Слова урока 1",
+     "hint": "Выберите слово по-английски",
+     "items": [
+      {
+       "q": "мама",
+       "options": [
+        "friend",
+        "mother",
+        "father"
+       ],
+       "answer": "mother",
+       "say": "mother",
+       "ru": null,
+       "emoji": "👩",
+       "why": null
+      },
+      {
+       "q": "папа",
+       "options": [
+        "husband",
+        "happy",
+        "father"
+       ],
+       "answer": "father",
+       "say": "father",
+       "ru": null,
+       "emoji": "👨",
+       "why": null
+      },
+      {
+       "q": "сын",
+       "options": [
+        "at home",
+        "son",
+        "teacher"
+       ],
+       "answer": "son",
+       "say": "son",
+       "ru": null,
+       "emoji": "👦",
+       "why": null
+      },
+      {
+       "q": "дочь",
+       "options": [
+        "tired",
+        "daughter",
+        "key"
+       ],
+       "answer": "daughter",
+       "say": "daughter",
+       "ru": null,
+       "emoji": "👧",
+       "why": null
+      },
+      {
+       "q": "муж",
+       "options": [
+        "at work",
+        "husband",
+        "from Russia"
+       ],
+       "answer": "husband",
+       "say": "husband",
+       "ru": null,
+       "emoji": "🤵",
+       "why": null
+      },
+      {
+       "q": "жена",
+       "options": [
+        "room",
+        "wife",
+        "son"
+       ],
+       "answer": "wife",
+       "say": "wife",
+       "ru": null,
+       "emoji": "👰",
+       "why": null
+      },
+      {
+       "q": "друг, подруга",
+       "options": [
+        "friend",
+        "mother",
+        "wife"
+       ],
+       "answer": "friend",
+       "say": "friend",
+       "ru": null,
+       "emoji": "🤗",
+       "why": null
+      },
+      {
+       "q": "учитель",
+       "options": [
+        "happy",
+        "teacher",
+        "daughter"
+       ],
+       "answer": "teacher",
+       "say": "teacher",
+       "ru": null,
+       "emoji": "👩‍🏫",
+       "why": null
+      },
+      {
+       "q": "врач",
+       "options": [
+        "doctor",
+        "friend",
+        "at home"
+       ],
+       "answer": "doctor",
+       "say": "doctor",
+       "ru": null,
+       "emoji": "👨‍⚕️",
+       "why": null
+      },
+      {
+       "q": "счастливый",
+       "options": [
+        "happy",
+        "key",
+        "tired"
+       ],
+       "answer": "happy",
+       "say": "happy",
+       "ru": null,
+       "emoji": "😊",
+       "why": null
+      },
+      {
+       "q": "уставший",
+       "options": [
+        "tired",
+        "from Russia",
+        "at work"
+       ],
+       "answer": "tired",
+       "say": "tired",
+       "ru": null,
+       "emoji": "😴",
+       "why": null
+      },
+      {
+       "q": "голодный",
+       "options": [
+        "room",
+        "hungry",
+        "son"
+       ],
+       "answer": "hungry",
+       "say": "hungry",
+       "ru": null,
+       "emoji": "😋",
+       "why": null
+      },
+      {
+       "q": "дома",
+       "options": [
+        "mother",
+        "at home",
+        "wife"
+       ],
+       "answer": "at home",
+       "say": "at home",
+       "ru": null,
+       "emoji": "🏠",
+       "why": null
+      },
+      {
+       "q": "на работе",
+       "options": [
+        "at work",
+        "daughter",
+        "doctor"
+       ],
+       "answer": "at work",
+       "say": "at work",
+       "ru": null,
+       "emoji": "🏢",
+       "why": null
+      }
+     ]
+    },
+    {
+     "id": "l1-listen",
+     "type": "listen",
+     "title": "Послушай и выбери",
+     "topic": "Аудирование",
+     "hint": "Нажмите 🔊 и выберите, что прозвучало",
+     "items": [
+      {
+       "say": "I am at home.",
+       "options": [
+        "I am at home.",
+        "I am at work.",
+        "We are at home."
+       ],
+       "answer": "I am at home.",
+       "ru": null
+      },
+      {
+       "say": "She is a teacher.",
+       "options": [
+        "She is a teacher.",
+        "He is a teacher.",
+        "She is a doctor."
+       ],
+       "answer": "She is a teacher.",
+       "ru": null
+      },
+      {
+       "say": "We are tired.",
+       "options": [
+        "We are tired.",
+        "We are happy.",
+        "They are tired."
+       ],
+       "answer": "We are tired.",
+       "ru": null
+      },
+      {
+       "say": "Are you hungry?",
+       "options": [
+        "Are you hungry?",
+        "You are hungry.",
+        "Are you happy?"
+       ],
+       "answer": "Are you hungry?",
+       "ru": null
+      },
+      {
+       "say": "He is not at home.",
+       "options": [
+        "He is not at home.",
+        "He is at home.",
+        "She is not at home."
+       ],
+       "answer": "He is not at home.",
+       "ru": null
+      },
+      {
+       "say": "This is my wife.",
+       "options": [
+        "This is my wife.",
+        "This is my son.",
+        "This is my friend."
+       ],
+       "answer": "This is my wife.",
+       "ru": null
+      }
+     ]
+    },
+    {
+     "id": "l1-story",
+     "type": "build",
+     "title": "Фразы из мультика",
+     "topic": "Фразы из мультика",
+     "hint": "Как в отеле",
+     "items": [
+      {
+       "ru": "Это моя жена.",
+       "answer": "This is my wife",
+       "say": "This is my wife",
+       "extra": []
+      },
+      {
+       "ru": "Мы из России.",
+       "answer": "We are from Russia",
+       "say": "We are from Russia",
+       "extra": []
+      },
+      {
+       "ru": "Мы очень устали.",
+       "answer": "We are very tired",
+       "say": "We are very tired",
+       "extra": []
+      },
+      {
+       "ru": "Номер большой?",
+       "answer": "Is it a big room",
+       "say": "Is it a big room",
+       "extra": []
+      },
+      {
+       "ru": "Я голоден!",
+       "answer": "I am hungry",
+       "say": "I am hungry",
+       "extra": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "A coffee, please": "audio/c941d584dd.mp3",
+  "A coffee, please!": "audio/d4aad08e44.mp3",
+  "A tea and two eggs": "audio/246ed46105.mp3",
+  "An apple.": "audio/cde3d7a686.mp3",
+  "Are you at home": "audio/1aaf9063a1.mp3",
+  "Are you hungry?": "audio/c17691672e.mp3",
+  "Close the window, please.": "audio/1ca3717b67.mp3",
+  "Five apples.": "audio/d34fb808c8.mp3",
+  "He is not at home": "audio/45b0ddc896.mp3",
+  "He is not at home.": "audio/e2ee2e1d1e.mp3",
+  "He is not tired.": "audio/410dcf9a14.mp3",
+  "He is tired.": "audio/c162e42501.mp3",
+  "How are you?": "audio/04e35eb3e4.mp3",
+  "I": "audio/dd7536794b.mp3",
+  "I am a teacher.": "audio/92364fd3e6.mp3",
+  "I am at home": "audio/15cf9b2d4a.mp3",
+  "I am at home.": "audio/4f068aa51f.mp3",
+  "I am hungry": "audio/9bb2fd6b82.mp3",
+  "I am hungry.": "audio/4dcd396672.mp3",
+  "I am not a doctor.": "audio/e6165c337a.mp3",
+  "I am not tired": "audio/b2ea19f4a1.mp3",
+  "I drink tea": "audio/4cd678e83b.mp3",
+  "I drink water.": "audio/f3369e1b09.mp3",
+  "I eat bread": "audio/70f230cb1d.mp3",
+  "I have a book.": "audio/2a6ba01206.mp3",
+  "I like apples": "audio/10fde6012f.mp3",
+  "I like coffee": "audio/7dd9e1030b.mp3",
+  "I like coffee.": "audio/b25dc14b85.mp3",
+  "I love apple pie": "audio/2c4c3328d9.mp3",
+  "Is it a big room": "audio/78727ddea8.mp3",
+  "Is she at home?": "audio/63cc24193a.mp3",
+  "It is cold": "audio/a47cebe68e.mp3",
+  "It is cold.": "audio/c5444b9208.mp3",
+  "My husband drinks coffee": "audio/8d601674f3.mp3",
+  "My mother is at work.": "audio/a7aabdab06.mp3",
+  "My son is at home.": "audio/87e06c3f47.mp3",
+  "No, he isn't.": "audio/8df9199824.mp3",
+  "Open the door, please.": "audio/274e9c16ce.mp3",
+  "Open the door.": "audio/9d77a9b51b.mp3",
+  "She is a doctor.": "audio/f004b9994c.mp3",
+  "She is a teacher": "audio/81573ff9b0.mp3",
+  "She is a teacher.": "audio/3f42c27493.mp3",
+  "Tatiana and Valery are from Russia.": "audio/1c80fd9054.mp3",
+  "Thank you very much": "audio/d903e64cbc.mp3",
+  "The room is big.": "audio/9ebe55947a.mp3",
+  "They are at home.": "audio/ec2892c4bc.mp3",
+  "They are happy": "audio/a7178f66fe.mp3",
+  "This is an apple.": "audio/b37820c8d3.mp3",
+  "This is my wife": "audio/fb577e4f16.mp3",
+  "This is my wife.": "audio/b2673e8bd7.mp3",
+  "Two cups.": "audio/e1d52d4883.mp3",
+  "We are from Russia": "audio/ac634e89f4.mp3",
+  "We are happy.": "audio/0d789b3741.mp3",
+  "We are tired": "audio/062bee44f4.mp3",
+  "We are tired.": "audio/d38d55071b.mp3",
+  "We are very tired": "audio/f786a68cdd.mp3",
+  "We aren't busy.": "audio/ee417ec112.mp3",
+  "We drink water": "audio/a452ceea20.mp3",
+  "We love music": "audio/05745bf58a.mp3",
+  "Yes, I am.": "audio/e7085ee481.mp3",
+  "You are my friend.": "audio/4254f1e9df.mp3",
+  "a book": "audio/e05f384d99.mp3",
+  "a child / children": "audio/5c090d923f.mp3",
+  "a cup": "audio/3cd10802c2.mp3",
+  "a man / men": "audio/961e7dafb2.mp3",
+  "a phone": "audio/c620185706.mp3",
+  "a plate": "audio/65010fb405.mp3",
+  "a woman / women": "audio/a27fd79ce6.mp3",
+  "an apple": "audio/735aa9df4c.mp3",
+  "an apple pie": "audio/ebe9ae6b52.mp3",
+  "an egg": "audio/c007ff4cde.mp3",
+  "an orange": "audio/819b017596.mp3",
+  "at home": "audio/585d4ab2ef.mp3",
+  "at work": "audio/b1e313c439.mp3",
+  "bread": "audio/dba7b12a19.mp3",
+  "coffee": "audio/24eb05d183.mp3",
+  "cold": "audio/75e52a0ecf.mp3",
+  "daughter": "audio/2b0cf95205.mp3",
+  "doctor": "audio/f9f16d97c9.mp3",
+  "drink": "audio/0b18a3d7b9.mp3",
+  "eat": "audio/9a97eda6d8.mp3",
+  "father": "audio/0de959beaa.mp3",
+  "five": "audio/30056e1cab.mp3",
+  "five apples": "audio/ee58b98d7f.mp3",
+  "four": "audio/8cbad96ace.mp3",
+  "four eggs": "audio/9826ae429e.mp3",
+  "friend": "audio/3af00c6cad.mp3",
+  "from Russia": "audio/2f40e92bf7.mp3",
+  "happy": "audio/56ab24c15b.mp3",
+  "he": "audio/6f96cfdfe5.mp3",
+  "hungry": "audio/a6e43300cd.mp3",
+  "husband": "audio/a2d4100de5.mp3",
+  "it": "audio/0d149b90e7.mp3",
+  "key": "audio/3c6e0b8a9c.mp3",
+  "like": "audio/be1ab1632e.mp3",
+  "milk": "audio/ecbdb882ae.mp3",
+  "mother": "audio/6ee6a213cb.mp3",
+  "music": "audio/18d6769919.mp3",
+  "one": "audio/f97c5d2994.mp3",
+  "room": "audio/fef2576d54.mp3",
+  "she": "audio/9eb0d040ef.mp3",
+  "son": "audio/498d3c6bfa.mp3",
+  "tea": "audio/7239ea2b5d.mp3",
+  "teacher": "audio/8d78838543.mp3",
+  "the door": "audio/8949f1678c.mp3",
+  "they": "audio/2bb3d86d95.mp3",
+  "three": "audio/35d6d33467.mp3",
+  "three books": "audio/817d7016cd.mp3",
+  "tired": "audio/287f44f35e.mp3",
+  "two": "audio/b8a9f715db.mp3",
+  "two children": "audio/f9230c5048.mp3",
+  "two cups": "audio/40d341d484.mp3",
+  "two men": "audio/9541edbed3.mp3",
+  "two women": "audio/513e78f7d6.mp3",
+  "view": "audio/1bda80f2be.mp3",
+  "water": "audio/9460370bb0.mp3",
+  "we": "audio/ff1ccf57e9.mp3",
+  "wife": "audio/bb4694a26a.mp3",
+  "you": "audio/639bae9ac6.mp3"
+ }
+}

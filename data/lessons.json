@@ -619,8 +619,8 @@
       {
        "q": "чашка",
        "options": [
-        "an egg",
         "coffee",
+        "an egg",
         "a cup"
        ],
        "answer": "a cup",
@@ -1406,8 +1406,8 @@
        "q": "мама",
        "options": [
         "friend",
-        "father",
-        "mother"
+        "mother",
+        "father"
        ],
        "answer": "mother",
        "say": "mother",
@@ -1522,8 +1522,8 @@
       {
        "q": "счастливый",
        "options": [
-        "key",
         "happy",
+        "key",
         "tired"
        ],
        "answer": "happy",
@@ -2201,8 +2201,8 @@
        "q": "суп",
        "options": [
         "soup",
-        "wine",
-        "photo"
+        "photo",
+        "wine"
        ],
        "answer": "soup",
        "say": "soup",
@@ -2331,8 +2331,8 @@
        "q": "фото",
        "options": [
         "on holiday",
-        "champagne",
-        "photo"
+        "photo",
+        "champagne"
        ],
        "answer": "photo",
        "say": "photo",
@@ -2477,6 +2477,1509 @@
      ]
     }
    ]
+  },
+  {
+   "id": 3,
+   "title": "Урок 3",
+   "subtitle": "Это и то: this, that, these, those. Числа и цены",
+   "videos": [
+    {
+     "id": "l3-grammar",
+     "kind": "grammar",
+     "title": "Грамматика: this, that, числа",
+     "src": "videos/l3-grammar.mp4?v=1",
+     "poster": "videos/l3-grammar.jpg"
+    },
+    {
+     "id": "l3-words",
+     "kind": "words",
+     "title": "Слова: одежда и покупки",
+     "src": "videos/l3-words.mp4?v=1",
+     "poster": "videos/l3-words.jpg"
+    },
+    {
+     "id": "l3-story",
+     "kind": "story",
+     "title": "Мультик: Магазин",
+     "src": "videos/l3-story.mp4?v=1",
+     "poster": "videos/l3-story.jpg"
+    }
+   ],
+   "words": [
+    {
+     "emoji": "👇",
+     "en": "this",
+     "tr": "зис",
+     "ru": "это (рядом)"
+    },
+    {
+     "emoji": "👉",
+     "en": "that",
+     "tr": "зэт",
+     "ru": "то (далеко)"
+    },
+    {
+     "emoji": "👇👇",
+     "en": "these",
+     "tr": "зиз",
+     "ru": "эти"
+    },
+    {
+     "emoji": "👉👉",
+     "en": "those",
+     "tr": "зоуз",
+     "ru": "те"
+    },
+    {
+     "emoji": "6️⃣",
+     "en": "six",
+     "tr": "сикс",
+     "ru": "шесть"
+    },
+    {
+     "emoji": "7️⃣",
+     "en": "seven",
+     "tr": "сэвн",
+     "ru": "семь"
+    },
+    {
+     "emoji": "8️⃣",
+     "en": "eight",
+     "tr": "эйт",
+     "ru": "восемь"
+    },
+    {
+     "emoji": "9️⃣",
+     "en": "nine",
+     "tr": "найн",
+     "ru": "девять"
+    },
+    {
+     "emoji": "🔟",
+     "en": "ten",
+     "tr": "тэн",
+     "ru": "десять"
+    },
+    {
+     "emoji": "1️⃣1️⃣",
+     "en": "eleven",
+     "tr": "илЭвн",
+     "ru": "одиннадцать"
+    },
+    {
+     "emoji": "1️⃣2️⃣",
+     "en": "twelve",
+     "tr": "твэлв",
+     "ru": "двенадцать"
+    },
+    {
+     "emoji": "1️⃣5️⃣",
+     "en": "fifteen",
+     "tr": "фифтИн",
+     "ru": "пятнадцать"
+    },
+    {
+     "emoji": "2️⃣0️⃣",
+     "en": "twenty",
+     "tr": "твЭнти",
+     "ru": "двадцать"
+    },
+    {
+     "emoji": "🏬",
+     "en": "shop",
+     "tr": "шоп",
+     "ru": "магазин"
+    },
+    {
+     "emoji": "👗",
+     "en": "dress",
+     "tr": "дрэс",
+     "ru": "платье"
+    },
+    {
+     "emoji": "👕",
+     "en": "T-shirt",
+     "tr": "тИ-шёрт",
+     "ru": "футболка"
+    },
+    {
+     "emoji": "👠",
+     "en": "shoes",
+     "tr": "шуз",
+     "ru": "туфли, обувь"
+    },
+    {
+     "emoji": "👜",
+     "en": "bag",
+     "tr": "бэг",
+     "ru": "сумка"
+    },
+    {
+     "emoji": "👒",
+     "en": "hat",
+     "tr": "хэт",
+     "ru": "шляпа"
+    },
+    {
+     "emoji": "🧥",
+     "en": "jacket",
+     "tr": "джЭкит",
+     "ru": "куртка"
+    },
+    {
+     "emoji": "🧣",
+     "en": "scarf",
+     "tr": "скаф",
+     "ru": "шарф"
+    },
+    {
+     "emoji": "💷",
+     "en": "pound",
+     "tr": "паунд",
+     "ru": "фунт"
+    },
+    {
+     "emoji": "💰",
+     "en": "money",
+     "tr": "мАни",
+     "ru": "деньги"
+    },
+    {
+     "emoji": "👍",
+     "en": "cheap",
+     "tr": "чип",
+     "ru": "дешёвый"
+    },
+    {
+     "emoji": "💎",
+     "en": "expensive",
+     "tr": "икспЭнсив",
+     "ru": "дорогой"
+    },
+    {
+     "emoji": "📏",
+     "en": "size",
+     "tr": "сайз",
+     "ru": "размер"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "l3-dem",
+     "type": "choose",
+     "title": "this, that, these, those",
+     "topic": "this / that / these / those",
+     "hint": "рядом: this, these · далеко: that, those · много: these, those",
+     "items": [
+      {
+       "q": "___ is my bag. 👜 (рядом)",
+       "options": [
+        "This",
+        "These",
+        "Those"
+       ],
+       "answer": "This",
+       "say": "This is my bag.",
+       "ru": "Это моя сумка.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "___ is a hotel. 🏨 (далеко)",
+       "options": [
+        "This",
+        "That",
+        "Those"
+       ],
+       "answer": "That",
+       "say": "That is a hotel.",
+       "ru": "Вон то отель.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "___ are my shoes. 👠 (рядом)",
+       "options": [
+        "This",
+        "These",
+        "That"
+       ],
+       "answer": "These",
+       "say": "These are my shoes.",
+       "ru": "Это мои туфли.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "___ are cheap. 👕👕 (далеко)",
+       "options": [
+        "That",
+        "These",
+        "Those"
+       ],
+       "answer": "Those",
+       "say": "Those are cheap.",
+       "ru": "Те дешёвые.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "This dress ___ beautiful.",
+       "options": [
+        "is",
+        "are",
+        "am"
+       ],
+       "answer": "is",
+       "say": "This dress is beautiful.",
+       "ru": "Это платье красивое.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "These shoes ___ new.",
+       "options": [
+        "is",
+        "are",
+        "am"
+       ],
+       "answer": "are",
+       "say": "These shoes are new.",
+       "ru": "Эти туфли новые.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "Those bags ___ expensive.",
+       "options": [
+        "is",
+        "are",
+        "am"
+       ],
+       "answer": "are",
+       "say": "Those bags are expensive.",
+       "ru": "Те сумки дорогие.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "That hat ___ terrible!",
+       "options": [
+        "is",
+        "are",
+        "am"
+       ],
+       "answer": "is",
+       "say": "That hat is terrible!",
+       "ru": "Та шляпа ужасная!",
+       "emoji": null,
+       "why": null
+      }
+     ]
+    },
+    {
+     "id": "l3-num",
+     "type": "choose",
+     "title": "Числа 6–20",
+     "topic": "Числа",
+     "hint": "13–19 кончаются на -teen, ударение в конце",
+     "items": [
+      {
+       "q": "7",
+       "options": [
+        "seven",
+        "six",
+        "eleven"
+       ],
+       "answer": "seven",
+       "say": "seven",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "12",
+       "options": [
+        "twenty",
+        "twelve",
+        "two"
+       ],
+       "answer": "twelve",
+       "say": "twelve",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "15",
+       "options": [
+        "fifty",
+        "fifteen",
+        "five"
+       ],
+       "answer": "fifteen",
+       "say": "fifteen",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "9",
+       "options": [
+        "nine",
+        "nineteen",
+        "ninety"
+       ],
+       "answer": "nine",
+       "say": "nine",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "20",
+       "options": [
+        "twelve",
+        "twenty",
+        "two"
+       ],
+       "answer": "twenty",
+       "say": "twenty",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "13",
+       "options": [
+        "thirty",
+        "thirteen",
+        "three"
+       ],
+       "answer": "thirteen",
+       "say": "thirteen",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "8",
+       "options": [
+        "eight",
+        "eighteen",
+        "eighty"
+       ],
+       "answer": "eight",
+       "say": "eight",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "11",
+       "options": [
+        "eleven",
+        "seven",
+        "one"
+       ],
+       "answer": "eleven",
+       "say": "eleven",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      }
+     ]
+    },
+    {
+     "id": "l3-price",
+     "type": "choose",
+     "title": "Сколько стоит?",
+     "topic": "Цены",
+     "hint": "How much is it? · How much are they?",
+     "items": [
+      {
+       "q": "Сколько это стоит?",
+       "options": [
+        "How much is it?",
+        "How much it is?",
+        "How many is it?"
+       ],
+       "answer": "How much is it?",
+       "say": "How much is it?",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "Сколько они стоят?",
+       "options": [
+        "How much are they?",
+        "How much is they?",
+        "How much they are?"
+       ],
+       "answer": "How much are they?",
+       "say": "How much are they?",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "Это стоит десять фунтов.",
+       "options": [
+        "It is ten pounds.",
+        "It ten pounds.",
+        "It are ten pounds."
+       ],
+       "answer": "It is ten pounds.",
+       "say": "It is ten pounds.",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "Это дёшево!",
+       "options": [
+        "It is cheap!",
+        "It is expensive!",
+        "It is big!"
+       ],
+       "answer": "It is cheap!",
+       "say": "It is cheap!",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "Это дорого!",
+       "options": [
+        "It is cheap!",
+        "It is expensive!",
+        "It is small!"
+       ],
+       "answer": "It is expensive!",
+       "say": "It is expensive!",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      }
+     ]
+    },
+    {
+     "id": "l3-build",
+     "type": "build",
+     "title": "Собери фразу",
+     "topic": "Предложения: магазин",
+     "hint": "this/that + is · these/those + are",
+     "items": [
+      {
+       "ru": "Это моя сумка.",
+       "answer": "This is my bag",
+       "say": "This is my bag",
+       "extra": []
+      },
+      {
+       "ru": "Эти туфли дешёвые.",
+       "answer": "These shoes are cheap",
+       "say": "These shoes are cheap",
+       "extra": []
+      },
+      {
+       "ru": "Сколько это стоит?",
+       "answer": "How much is it",
+       "say": "How much is it",
+       "extra": []
+      },
+      {
+       "ru": "Это стоит двенадцать фунтов.",
+       "answer": "It is twelve pounds",
+       "say": "It is twelve pounds",
+       "extra": []
+      },
+      {
+       "ru": "Та шляпа ужасная!",
+       "answer": "That hat is terrible",
+       "say": "That hat is terrible",
+       "extra": []
+      },
+      {
+       "ru": "Какой у вас размер?",
+       "answer": "What is your size",
+       "say": "What is your size",
+       "extra": []
+      }
+     ]
+    },
+    {
+     "id": "l3-words",
+     "type": "choose",
+     "title": "Слова: покупки",
+     "topic": "Слова урока 3",
+     "hint": "Выберите слово по-английски",
+     "items": [
+      {
+       "q": "магазин",
+       "options": [
+        "shop",
+        "jacket",
+        "dress"
+       ],
+       "answer": "shop",
+       "say": "shop",
+       "ru": null,
+       "emoji": "🏬",
+       "why": null
+      },
+      {
+       "q": "платье",
+       "options": [
+        "money",
+        "dress",
+        "bag"
+       ],
+       "answer": "dress",
+       "say": "dress",
+       "ru": null,
+       "emoji": "👗",
+       "why": null
+      },
+      {
+       "q": "футболка",
+       "options": [
+        "scarf",
+        "size",
+        "T-shirt"
+       ],
+       "answer": "T-shirt",
+       "say": "T-shirt",
+       "ru": null,
+       "emoji": "👕",
+       "why": null
+      },
+      {
+       "q": "туфли, обувь",
+       "options": [
+        "T-shirt",
+        "shoes",
+        "cheap"
+       ],
+       "answer": "shoes",
+       "say": "shoes",
+       "ru": null,
+       "emoji": "👠",
+       "why": null
+      },
+      {
+       "q": "сумка",
+       "options": [
+        "jacket",
+        "bag",
+        "shop"
+       ],
+       "answer": "bag",
+       "say": "bag",
+       "ru": null,
+       "emoji": "👜",
+       "why": null
+      },
+      {
+       "q": "шляпа",
+       "options": [
+        "hat",
+        "money",
+        "shoes"
+       ],
+       "answer": "hat",
+       "say": "hat",
+       "ru": null,
+       "emoji": "👒",
+       "why": null
+      },
+      {
+       "q": "куртка",
+       "options": [
+        "size",
+        "scarf",
+        "jacket"
+       ],
+       "answer": "jacket",
+       "say": "jacket",
+       "ru": null,
+       "emoji": "🧥",
+       "why": null
+      },
+      {
+       "q": "шарф",
+       "options": [
+        "scarf",
+        "cheap",
+        "T-shirt"
+       ],
+       "answer": "scarf",
+       "say": "scarf",
+       "ru": null,
+       "emoji": "🧣",
+       "why": null
+      },
+      {
+       "q": "фунт",
+       "options": [
+        "shop",
+        "hat",
+        "pound"
+       ],
+       "answer": "pound",
+       "say": "pound",
+       "ru": null,
+       "emoji": "💷",
+       "why": null
+      },
+      {
+       "q": "деньги",
+       "options": [
+        "money",
+        "shoes",
+        "pound"
+       ],
+       "answer": "money",
+       "say": "money",
+       "ru": null,
+       "emoji": "💰",
+       "why": null
+      },
+      {
+       "q": "дешёвый",
+       "options": [
+        "size",
+        "cheap",
+        "jacket"
+       ],
+       "answer": "cheap",
+       "say": "cheap",
+       "ru": null,
+       "emoji": "👍",
+       "why": null
+      },
+      {
+       "q": "дорогой",
+       "options": [
+        "expensive",
+        "T-shirt",
+        "money"
+       ],
+       "answer": "expensive",
+       "say": "expensive",
+       "ru": null,
+       "emoji": "💎",
+       "why": null
+      },
+      {
+       "q": "размер",
+       "options": [
+        "size",
+        "hat",
+        "shop"
+       ],
+       "answer": "size",
+       "say": "size",
+       "ru": null,
+       "emoji": "📏",
+       "why": null
+      }
+     ]
+    },
+    {
+     "id": "l3-listen",
+     "type": "listen",
+     "title": "Послушай и выбери",
+     "topic": "Аудирование",
+     "hint": "Нажмите 🔊 и выберите, что прозвучало",
+     "items": [
+      {
+       "say": "How much is this dress?",
+       "options": [
+        "How much is this dress?",
+        "How much is that bag?",
+        "How much are these shoes?"
+       ],
+       "answer": "How much is this dress?",
+       "ru": null
+      },
+      {
+       "say": "It is fifteen pounds.",
+       "options": [
+        "It is fifteen pounds.",
+        "It is fifty pounds.",
+        "It is five pounds."
+       ],
+       "answer": "It is fifteen pounds.",
+       "ru": null
+      },
+      {
+       "say": "These shoes are cheap.",
+       "options": [
+        "These shoes are cheap.",
+        "Those shoes are cheap.",
+        "These shoes are expensive."
+       ],
+       "answer": "These shoes are cheap.",
+       "ru": null
+      },
+      {
+       "say": "That hat is terrible!",
+       "options": [
+        "That hat is terrible!",
+        "This hat is beautiful!",
+        "That bag is terrible!"
+       ],
+       "answer": "That hat is terrible!",
+       "ru": null
+      },
+      {
+       "say": "Thirteen.",
+       "options": [
+        "Thirteen.",
+        "Thirty.",
+        "Three."
+       ],
+       "answer": "Thirteen.",
+       "ru": null
+      },
+      {
+       "say": "What is your size?",
+       "options": [
+        "What is your size?",
+        "What is your name?",
+        "What is the price?"
+       ],
+       "answer": "What is your size?",
+       "ru": null
+      }
+     ]
+    },
+    {
+     "id": "l3-story",
+     "type": "build",
+     "title": "Фразы из мультика",
+     "topic": "Фразы из мультика",
+     "hint": "Как в магазине",
+     "items": [
+      {
+       "ru": "Сколько стоит это платье?",
+       "answer": "How much is this dress",
+       "say": "How much is this dress",
+       "extra": []
+      },
+      {
+       "ru": "Это стоит двадцать фунтов.",
+       "answer": "It is twenty pounds",
+       "say": "It is twenty pounds",
+       "extra": []
+      },
+      {
+       "ru": "Эта футболка очень маленькая.",
+       "answer": "This T-shirt is very small",
+       "say": "This T-shirt is very small",
+       "extra": []
+      },
+      {
+       "ru": "Эта шляпа ужасная!",
+       "answer": "This hat is terrible",
+       "say": "This hat is terrible",
+       "extra": []
+      },
+      {
+       "ru": "Наши сумки полные!",
+       "answer": "Our bags are full",
+       "say": "Our bags are full",
+       "extra": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Урок 4",
+   "subtitle": "There is / there are. Где? Дорога по городу",
+   "videos": [
+    {
+     "id": "l4-grammar",
+     "kind": "grammar",
+     "title": "Грамматика: there is, there are, where",
+     "src": "videos/l4-grammar.mp4?v=1",
+     "poster": "videos/l4-grammar.jpg"
+    },
+    {
+     "id": "l4-words",
+     "kind": "words",
+     "title": "Слова: город",
+     "src": "videos/l4-words.mp4?v=1",
+     "poster": "videos/l4-words.jpg"
+    },
+    {
+     "id": "l4-story",
+     "kind": "story",
+     "title": "Мультик: Где наш отель?",
+     "src": "videos/l4-story.mp4?v=1",
+     "poster": "videos/l4-story.jpg"
+    }
+   ],
+   "words": [
+    {
+     "emoji": "🛣️",
+     "en": "street",
+     "tr": "стрит",
+     "ru": "улица"
+    },
+    {
+     "emoji": "🌳",
+     "en": "park",
+     "tr": "парк",
+     "ru": "парк"
+    },
+    {
+     "emoji": "🏦",
+     "en": "bank",
+     "tr": "бэнк",
+     "ru": "банк"
+    },
+    {
+     "emoji": "💊",
+     "en": "pharmacy",
+     "tr": "фАрмэси",
+     "ru": "аптека"
+    },
+    {
+     "emoji": "🏥",
+     "en": "hospital",
+     "tr": "хОспитл",
+     "ru": "больница"
+    },
+    {
+     "emoji": "🛒",
+     "en": "supermarket",
+     "tr": "сУпэмакит",
+     "ru": "супермаркет"
+    },
+    {
+     "emoji": "🚉",
+     "en": "station",
+     "tr": "стЭйшн",
+     "ru": "вокзал, станция"
+    },
+    {
+     "emoji": "🚌",
+     "en": "bus",
+     "tr": "бас",
+     "ru": "автобус"
+    },
+    {
+     "emoji": "🚕",
+     "en": "taxi",
+     "tr": "тЭкси",
+     "ru": "такси"
+    },
+    {
+     "emoji": "🏛️",
+     "en": "museum",
+     "tr": "мьюзИэм",
+     "ru": "музей"
+    },
+    {
+     "emoji": "🚻",
+     "en": "toilet",
+     "tr": "тОйлит",
+     "ru": "туалет"
+    },
+    {
+     "emoji": "🗺️",
+     "en": "map",
+     "tr": "мэп",
+     "ru": "карта"
+    },
+    {
+     "emoji": "📍",
+     "en": "near",
+     "tr": "нИэ",
+     "ru": "рядом, возле"
+    },
+    {
+     "emoji": "⬅️",
+     "en": "left",
+     "tr": "лэфт",
+     "ru": "налево"
+    },
+    {
+     "emoji": "➡️",
+     "en": "right",
+     "tr": "райт",
+     "ru": "направо"
+    },
+    {
+     "emoji": "⬆️",
+     "en": "straight",
+     "tr": "стрэйт",
+     "ru": "прямо"
+    },
+    {
+     "emoji": "❓",
+     "en": "where",
+     "tr": "уЭа",
+     "ru": "где"
+    },
+    {
+     "emoji": "🙋",
+     "en": "Excuse me!",
+     "tr": "икскьЮз ми",
+     "ru": "Извините!"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "l4-there",
+     "type": "choose",
+     "title": "There is или there are?",
+     "topic": "There is / there are",
+     "hint": "один: there is · много: there are",
+     "items": [
+      {
+       "q": "There ___ a bank near here.",
+       "options": [
+        "is",
+        "are"
+       ],
+       "answer": "is",
+       "say": "There is a bank near here.",
+       "ru": "Рядом есть банк.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "There ___ two parks.",
+       "options": [
+        "is",
+        "are"
+       ],
+       "answer": "are",
+       "say": "There are two parks.",
+       "ru": "Есть два парка.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "There ___ a pharmacy on this street.",
+       "options": [
+        "is",
+        "are"
+       ],
+       "answer": "is",
+       "say": "There is a pharmacy on this street.",
+       "ru": "На этой улице есть аптека.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "There ___ many museums in London.",
+       "options": [
+        "is",
+        "are"
+       ],
+       "answer": "are",
+       "say": "There are many museums in London.",
+       "ru": "В Лондоне много музеев.",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "There ___ five bags in my hands!",
+       "options": [
+        "is",
+        "are"
+       ],
+       "answer": "are",
+       "say": "There are five bags in my hands!",
+       "ru": "У меня в руках пять пакетов!",
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "There ___ a map on my phone.",
+       "options": [
+        "is",
+        "are"
+       ],
+       "answer": "is",
+       "say": "There is a map on my phone.",
+       "ru": "У меня в телефоне есть карта.",
+       "emoji": null,
+       "why": null
+      }
+     ]
+    },
+    {
+     "id": "l4-q",
+     "type": "choose",
+     "title": "Вопросы и ответы",
+     "topic": "Is there…? / Where…?",
+     "hint": "Is there…? · Where is…? · Yes, there is.",
+     "items": [
+      {
+       "q": "Здесь рядом есть аптека?",
+       "options": [
+        "Is there a pharmacy near here?",
+        "There is a pharmacy near here?",
+        "Are there a pharmacy near here?"
+       ],
+       "answer": "Is there a pharmacy near here?",
+       "say": "Is there a pharmacy near here?",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "Ответьте «да»: Is there a bank?",
+       "options": [
+        "Yes, there is.",
+        "Yes, it is.",
+        "Yes, there are."
+       ],
+       "answer": "Yes, there is.",
+       "say": "Yes, there is.",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "Ответьте «нет»: Is there a park?",
+       "options": [
+        "No, there isn't.",
+        "No, there aren't.",
+        "No, it not."
+       ],
+       "answer": "No, there isn't.",
+       "say": "No, there isn't.",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "Где отель?",
+       "options": [
+        "Where is the hotel?",
+        "Where the hotel is?",
+        "Where are the hotel?"
+       ],
+       "answer": "Where is the hotel?",
+       "say": "Where is the hotel?",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "Извините, где туалет?",
+       "options": [
+        "Excuse me, where is the toilet?",
+        "Sorry me, where toilet?",
+        "Excuse, where is toilet?"
+       ],
+       "answer": "Excuse me, where is the toilet?",
+       "say": "Excuse me, where is the toilet?",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      }
+     ]
+    },
+    {
+     "id": "l4-dir",
+     "type": "choose",
+     "title": "Налево, направо, прямо",
+     "topic": "Дорога",
+     "hint": "left · right · straight",
+     "items": [
+      {
+       "q": "⬅️ Поверните налево.",
+       "options": [
+        "Turn left.",
+        "Turn right.",
+        "Go straight."
+       ],
+       "answer": "Turn left.",
+       "say": "Turn left.",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "➡️ Поверните направо.",
+       "options": [
+        "Turn left.",
+        "Turn right.",
+        "Go straight."
+       ],
+       "answer": "Turn right.",
+       "say": "Turn right.",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "⬆️ Идите прямо.",
+       "options": [
+        "Turn left.",
+        "Turn right.",
+        "Go straight."
+       ],
+       "answer": "Go straight.",
+       "say": "Go straight.",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      },
+      {
+       "q": "📍 Это возле банка.",
+       "options": [
+        "It is near the bank.",
+        "It is the bank.",
+        "It near bank."
+       ],
+       "answer": "It is near the bank.",
+       "say": "It is near the bank.",
+       "ru": null,
+       "emoji": null,
+       "why": null
+      }
+     ]
+    },
+    {
+     "id": "l4-build",
+     "type": "build",
+     "title": "Собери фразу",
+     "topic": "Предложения: город",
+     "hint": "There is/are … · Where is …?",
+     "items": [
+      {
+       "ru": "Рядом есть банк.",
+       "answer": "There is a bank near here",
+       "say": "There is a bank near here",
+       "extra": []
+      },
+      {
+       "ru": "Есть два парка.",
+       "answer": "There are two parks",
+       "say": "There are two parks",
+       "extra": []
+      },
+      {
+       "ru": "Где наш отель?",
+       "answer": "Where is our hotel",
+       "say": "Where is our hotel",
+       "extra": []
+      },
+      {
+       "ru": "Здесь рядом есть отель?",
+       "answer": "Is there a hotel near here",
+       "say": "Is there a hotel near here",
+       "extra": []
+      },
+      {
+       "ru": "Отель возле банка.",
+       "answer": "The hotel is near the bank",
+       "say": "The hotel is near the bank",
+       "extra": []
+      },
+      {
+       "ru": "Мой телефон сел.",
+       "answer": "My phone is dead",
+       "say": "My phone is dead",
+       "extra": []
+      }
+     ]
+    },
+    {
+     "id": "l4-words",
+     "type": "choose",
+     "title": "Слова: город",
+     "topic": "Слова урока 4",
+     "hint": "Выберите слово по-английски",
+     "items": [
+      {
+       "q": "улица",
+       "options": [
+        "station",
+        "park",
+        "street"
+       ],
+       "answer": "street",
+       "say": "street",
+       "ru": null,
+       "emoji": "🛣️",
+       "why": null
+      },
+      {
+       "q": "парк",
+       "options": [
+        "hospital",
+        "museum",
+        "park"
+       ],
+       "answer": "park",
+       "say": "park",
+       "ru": null,
+       "emoji": "🌳",
+       "why": null
+      },
+      {
+       "q": "банк",
+       "options": [
+        "bank",
+        "bus",
+        "near"
+       ],
+       "answer": "bank",
+       "say": "bank",
+       "ru": null,
+       "emoji": "🏦",
+       "why": null
+      },
+      {
+       "q": "аптека",
+       "options": [
+        "toilet",
+        "pharmacy",
+        "straight"
+       ],
+       "answer": "pharmacy",
+       "say": "pharmacy",
+       "ru": null,
+       "emoji": "💊",
+       "why": null
+      },
+      {
+       "q": "больница",
+       "options": [
+        "street",
+        "left",
+        "hospital"
+       ],
+       "answer": "hospital",
+       "say": "hospital",
+       "ru": null,
+       "emoji": "🏥",
+       "why": null
+      },
+      {
+       "q": "супермаркет",
+       "options": [
+        "supermarket",
+        "pharmacy",
+        "where"
+       ],
+       "answer": "supermarket",
+       "say": "supermarket",
+       "ru": null,
+       "emoji": "🛒",
+       "why": null
+      },
+      {
+       "q": "вокзал, станция",
+       "options": [
+        "bus",
+        "park",
+        "station"
+       ],
+       "answer": "station",
+       "say": "station",
+       "ru": null,
+       "emoji": "🚉",
+       "why": null
+      },
+      {
+       "q": "автобус",
+       "options": [
+        "hospital",
+        "bus",
+        "toilet"
+       ],
+       "answer": "bus",
+       "say": "bus",
+       "ru": null,
+       "emoji": "🚌",
+       "why": null
+      },
+      {
+       "q": "такси",
+       "options": [
+        "left",
+        "bus",
+        "taxi"
+       ],
+       "answer": "taxi",
+       "say": "taxi",
+       "ru": null,
+       "emoji": "🚕",
+       "why": null
+      },
+      {
+       "q": "музей",
+       "options": [
+        "where",
+        "map",
+        "museum"
+       ],
+       "answer": "museum",
+       "say": "museum",
+       "ru": null,
+       "emoji": "🏛️",
+       "why": null
+      },
+      {
+       "q": "туалет",
+       "options": [
+        "toilet",
+        "right",
+        "park"
+       ],
+       "answer": "toilet",
+       "say": "toilet",
+       "ru": null,
+       "emoji": "🚻",
+       "why": null
+      },
+      {
+       "q": "карта",
+       "options": [
+        "map",
+        "Excuse me!",
+        "hospital"
+       ],
+       "answer": "map",
+       "say": "map",
+       "ru": null,
+       "emoji": "🗺️",
+       "why": null
+      },
+      {
+       "q": "рядом, возле",
+       "options": [
+        "near",
+        "bank",
+        "bus"
+       ],
+       "answer": "near",
+       "say": "near",
+       "ru": null,
+       "emoji": "📍",
+       "why": null
+      },
+      {
+       "q": "налево",
+       "options": [
+        "toilet",
+        "supermarket",
+        "left"
+       ],
+       "answer": "left",
+       "say": "left",
+       "ru": null,
+       "emoji": "⬅️",
+       "why": null
+      }
+     ]
+    },
+    {
+     "id": "l4-listen",
+     "type": "listen",
+     "title": "Послушай и выбери",
+     "topic": "Аудирование",
+     "hint": "Нажмите 🔊 и выберите, что прозвучало",
+     "items": [
+      {
+       "say": "Where is the station?",
+       "options": [
+        "Where is the station?",
+        "Where is the hotel?",
+        "Where is the bank?"
+       ],
+       "answer": "Where is the station?",
+       "ru": null
+      },
+      {
+       "say": "Turn right.",
+       "options": [
+        "Turn right.",
+        "Turn left.",
+        "Go straight."
+       ],
+       "answer": "Turn right.",
+       "ru": null
+      },
+      {
+       "say": "There is a park near here.",
+       "options": [
+        "There is a park near here.",
+        "There is a bank near here.",
+        "There are two parks."
+       ],
+       "answer": "There is a park near here.",
+       "ru": null
+      },
+      {
+       "say": "Is there a pharmacy near here?",
+       "options": [
+        "Is there a pharmacy near here?",
+        "Is there a hospital near here?",
+        "Is there a taxi near here?"
+       ],
+       "answer": "Is there a pharmacy near here?",
+       "ru": null
+      },
+      {
+       "say": "Excuse me!",
+       "options": [
+        "Excuse me!",
+        "Thank you!",
+        "Nice to meet you!"
+       ],
+       "answer": "Excuse me!",
+       "ru": null
+      }
+     ]
+    },
+    {
+     "id": "l4-story",
+     "type": "build",
+     "title": "Фразы из мультика",
+     "topic": "Фразы из мультика",
+     "hint": "Как в Лондоне",
+     "items": [
+      {
+       "ru": "Где наш отель?",
+       "answer": "Where is our hotel",
+       "say": "Where is our hotel",
+       "extra": []
+      },
+      {
+       "ru": "Извините! Здесь рядом есть отель?",
+       "answer": "Excuse me! Is there a hotel near here",
+       "say": "Excuse me! Is there a hotel near here",
+       "extra": []
+      },
+      {
+       "ru": "Да, есть. Поверните налево.",
+       "answer": "Yes, there is. Turn left",
+       "say": "Yes, there is. Turn left",
+       "extra": []
+      },
+      {
+       "ru": "У меня в руках пять пакетов!",
+       "answer": "There are five bags in my hands",
+       "say": "There are five bags in my hands",
+       "extra": []
+      }
+     ]
+    }
+   ]
   }
  ],
  "audio": {
@@ -2490,7 +3993,11 @@
   "Are you hungry?": "audio/c17691672e.mp3",
   "Close the window, please.": "audio/1ca3717b67.mp3",
   "Emma's friend": "audio/854aa75e1b.mp3",
+  "Excuse me!": "audio/b98ff36dc0.mp3",
+  "Excuse me! Is there a hotel near here": "audio/3dcd6d75e1.mp3",
+  "Excuse me, where is the toilet?": "audio/c22d83afa0.mp3",
   "Five apples.": "audio/d34fb808c8.mp3",
+  "Go straight.": "audio/0a9993d67e.mp3",
   "He is not at home": "audio/45b0ddc896.mp3",
   "He is not at home.": "audio/e2ee2e1d1e.mp3",
   "He is not tired.": "audio/410dcf9a14.mp3",
@@ -2501,6 +4008,11 @@
   "His wife is Tatiana.": "audio/9e2ece99e2.mp3",
   "His wife is on holiday": "audio/bde2003342.mp3",
   "How are you?": "audio/04e35eb3e4.mp3",
+  "How much are they?": "audio/69ea0fbe6a.mp3",
+  "How much is it": "audio/67fde92311.mp3",
+  "How much is it?": "audio/6ca7524a64.mp3",
+  "How much is this dress": "audio/2b974e5e26.mp3",
+  "How much is this dress?": "audio/4b3afec986.mp3",
   "I": "audio/dd7536794b.mp3",
   "I am a teacher.": "audio/92364fd3e6.mp3",
   "I am at home": "audio/15cf9b2d4a.mp3",
@@ -2522,37 +4034,78 @@
   "I, my": "audio/945195d6bb.mp3",
   "Is it a big room": "audio/78727ddea8.mp3",
   "Is she at home?": "audio/63cc24193a.mp3",
+  "Is there a hotel near here": "audio/d2faf91429.mp3",
+  "Is there a pharmacy near here?": "audio/b888cabc52.mp3",
+  "It is cheap!": "audio/f73e4b7983.mp3",
   "It is cold": "audio/a47cebe68e.mp3",
   "It is cold.": "audio/c5444b9208.mp3",
+  "It is expensive!": "audio/cc7d454662.mp3",
+  "It is fifteen pounds.": "audio/7fa209b25a.mp3",
+  "It is near the bank.": "audio/ad32d8c2e8.mp3",
+  "It is ten pounds.": "audio/db3f026e91.mp3",
+  "It is twelve pounds": "audio/0c1a0427a3.mp3",
+  "It is twenty pounds": "audio/c88b95efe8.mp3",
   "My eggs are cold": "audio/09d385d92e.mp3",
   "My husband drinks coffee": "audio/8d601674f3.mp3",
   "My mother is at work.": "audio/a7aabdab06.mp3",
   "My name is Tatiana": "audio/6cc871955f.mp3",
   "My name is Tatiana.": "audio/2df2409e37.mp3",
+  "My phone is dead": "audio/eb3cd5a61f.mp3",
   "My son is at home.": "audio/87e06c3f47.mp3",
   "My steak is delicious!": "audio/7695622883.mp3",
   "No, he isn't.": "audio/8df9199824.mp3",
+  "No, there isn't.": "audio/c81ddbb41e.mp3",
   "Open the door, please.": "audio/274e9c16ce.mp3",
   "Open the door.": "audio/9d77a9b51b.mp3",
+  "Our bags are full": "audio/b430912b58.mp3",
   "Our room is big": "audio/1576ded333.mp3",
   "Our room is big.": "audio/2e3854dd95.mp3",
   "She is a doctor.": "audio/f004b9994c.mp3",
   "She is a teacher": "audio/81573ff9b0.mp3",
   "She is a teacher.": "audio/3f42c27493.mp3",
   "Stop! Photo first": "audio/3fb55a1168.mp3",
+  "T-shirt": "audio/a19377ffbf.mp3",
   "Tanya, your photo is beautiful!": "audio/22b378b7c6.mp3",
   "Tatiana and Valery are from Russia.": "audio/1c80fd9054.mp3",
   "Tatiana's son": "audio/dcab7f7f10.mp3",
   "Thank you very much": "audio/d903e64cbc.mp3",
+  "That hat is terrible": "audio/acc7f5820d.mp3",
+  "That hat is terrible!": "audio/3a76ce2037.mp3",
+  "That is a hotel.": "audio/ced51b42c6.mp3",
   "The bill, please": "audio/bc2fb7ff7d.mp3",
   "The bill, please.": "audio/25fad04204.mp3",
+  "The hotel is near the bank": "audio/829925ec43.mp3",
   "The room is big.": "audio/9ebe55947a.mp3",
+  "There are five bags in my hands": "audio/454d5af9d1.mp3",
+  "There are five bags in my hands!": "audio/23ff28446c.mp3",
+  "There are many museums in London.": "audio/51b155b7e9.mp3",
+  "There are two parks": "audio/78d7e8c1a4.mp3",
+  "There are two parks.": "audio/0ed9c82f6e.mp3",
+  "There is a bank near here": "audio/63c776e4bf.mp3",
+  "There is a bank near here.": "audio/35a8bf47e9.mp3",
+  "There is a map on my phone.": "audio/5adcea6545.mp3",
+  "There is a park near here.": "audio/3ea7088e03.mp3",
+  "There is a pharmacy on this street.": "audio/ba70d97d61.mp3",
+  "These are my shoes.": "audio/9a5b1b9e85.mp3",
+  "These shoes are cheap": "audio/9142bbc3f1.mp3",
+  "These shoes are cheap.": "audio/4d30f1b5b9.mp3",
+  "These shoes are new.": "audio/666db4870f.mp3",
   "They are at home.": "audio/ec2892c4bc.mp3",
   "They are at their hotel.": "audio/3c626791b7.mp3",
   "They are happy": "audio/a7178f66fe.mp3",
+  "Thirteen.": "audio/f7f73099ca.mp3",
+  "This T-shirt is very small": "audio/7572390b8a.mp3",
+  "This dress is beautiful.": "audio/186b9c6f2e.mp3",
+  "This hat is terrible": "audio/96ccc2cbc4.mp3",
   "This is an apple.": "audio/b37820c8d3.mp3",
+  "This is my bag": "audio/91f1f7bd45.mp3",
+  "This is my bag.": "audio/df9f4baa3d.mp3",
   "This is my wife": "audio/fb577e4f16.mp3",
   "This is my wife.": "audio/b2673e8bd7.mp3",
+  "Those are cheap.": "audio/9de05012b2.mp3",
+  "Those bags are expensive.": "audio/cd3bd6ddbe.mp3",
+  "Turn left.": "audio/214975c935.mp3",
+  "Turn right.": "audio/e881cc5b22.mp3",
   "Two cups.": "audio/e1d52d4883.mp3",
   "Valery's wife": "audio/b68de11b17.mp3",
   "We are from Russia": "audio/ac634e89f4.mp3",
@@ -2567,7 +4120,14 @@
   "We love music": "audio/05745bf58a.mp3",
   "What is your name": "audio/d42fab0e24.mp3",
   "What is your name?": "audio/f6429fe0f1.mp3",
+  "What is your size": "audio/6925f77e5a.mp3",
+  "What is your size?": "audio/d44c357755.mp3",
+  "Where is our hotel": "audio/c2c8c628ea.mp3",
+  "Where is the hotel?": "audio/77fb860436.mp3",
+  "Where is the station?": "audio/cb0011cef6.mp3",
   "Yes, I am.": "audio/e7085ee481.mp3",
+  "Yes, there is.": "audio/f161568081.mp3",
+  "Yes, there is. Turn left": "audio/d828948cf7.mp3",
   "You are my friend.": "audio/4254f1e9df.mp3",
   "a book": "audio/e05f384d99.mp3",
   "a child / children": "audio/5c090d923f.mp3",
@@ -2582,19 +4142,28 @@
   "an orange": "audio/819b017596.mp3",
   "at home": "audio/585d4ab2ef.mp3",
   "at work": "audio/b1e313c439.mp3",
+  "bag": "audio/4a82715423.mp3",
+  "bank": "audio/bd5af1f610.mp3",
   "beer": "audio/3e1867f5ae.mp3",
   "bread": "audio/dba7b12a19.mp3",
   "breakfast": "audio/835ef6c0b2.mp3",
+  "bus": "audio/d20f83ee69.mp3",
   "cake": "audio/a1b8585122.mp3",
   "champagne": "audio/5596efe53a.mp3",
+  "cheap": "audio/e40b34e338.mp3",
   "coffee": "audio/24eb05d183.mp3",
   "cold": "audio/75e52a0ecf.mp3",
   "daughter": "audio/2b0cf95205.mp3",
   "delicious": "audio/d9f4b96fcf.mp3",
   "doctor": "audio/f9f16d97c9.mp3",
+  "dress": "audio/ccaaac957e.mp3",
   "drink": "audio/0b18a3d7b9.mp3",
   "eat": "audio/9a97eda6d8.mp3",
+  "eight": "audio/24d27c169c.mp3",
+  "eleven": "audio/9c8454ddf7.mp3",
+  "expensive": "audio/f384d48efa.mp3",
   "father": "audio/0de959beaa.mp3",
+  "fifteen": "audio/92a2132e01.mp3",
   "fish": "audio/83e4a96aed.mp3",
   "five": "audio/30056e1cab.mp3",
   "five apples": "audio/ee58b98d7f.mp3",
@@ -2603,44 +4172,77 @@
   "friend": "audio/3af00c6cad.mp3",
   "from Russia": "audio/2f40e92bf7.mp3",
   "happy": "audio/56ab24c15b.mp3",
+  "hat": "audio/46b5e59b2f.mp3",
   "he": "audio/6f96cfdfe5.mp3",
   "he, his": "audio/ae2b237d55.mp3",
   "her": "audio/a43b4caa46.mp3",
   "his": "audio/65b50b04a6.mp3",
+  "hospital": "audio/8b42a1c9b8.mp3",
   "hungry": "audio/a6e43300cd.mp3",
   "husband": "audio/a2d4100de5.mp3",
   "it": "audio/0d149b90e7.mp3",
+  "jacket": "audio/f4ebf8a096.mp3",
   "key": "audio/3c6e0b8a9c.mp3",
+  "left": "audio/811882fecd.mp3",
   "like": "audio/be1ab1632e.mp3",
+  "map": "audio/1d78dc8ed5.mp3",
   "menu": "audio/8d6ab84ca2.mp3",
   "milk": "audio/ecbdb882ae.mp3",
+  "money": "audio/9726255eec.mp3",
   "mother": "audio/6ee6a213cb.mp3",
+  "museum": "audio/eb0ea0bc6c.mp3",
   "music": "audio/18d6769919.mp3",
   "my": "audio/6864f389d9.mp3",
   "my son's name": "audio/257ea6a87f.mp3",
   "name": "audio/b068931cc4.mp3",
+  "near": "audio/85f06cc816.mp3",
+  "nine": "audio/c785e1ed29.mp3",
   "on holiday": "audio/77aa795a41.mp3",
   "one": "audio/f97c5d2994.mp3",
   "our": "audio/162e31afc5.mp3",
+  "park": "audio/fb45615cea.mp3",
+  "pharmacy": "audio/bf4e28785a.mp3",
   "photo": "audio/5ae0c1c8a5.mp3",
   "potatoes": "audio/e1a1f0be30.mp3",
+  "pound": "audio/63cc396cbe.mp3",
+  "right": "audio/7c4f294078.mp3",
   "room": "audio/fef2576d54.mp3",
   "salad": "audio/c2e055acd7.mp3",
+  "scarf": "audio/50a02d628e.mp3",
+  "seven": "audio/bb3aec0fdc.mp3",
   "she": "audio/9eb0d040ef.mp3",
   "she, her": "audio/2c45963d8c.mp3",
+  "shoes": "audio/b0a8b6f820.mp3",
+  "shop": "audio/fb54f3c599.mp3",
+  "six": "audio/f52b5e449a.mp3",
+  "size": "audio/f7bd60b75b.mp3",
   "son": "audio/498d3c6bfa.mp3",
   "soup": "audio/98a5f537c4.mp3",
+  "station": "audio/e8ed3f2846.mp3",
   "steak": "audio/35e244830b.mp3",
+  "straight": "audio/3a7ec495ee.mp3",
+  "street": "audio/1f4a9685e3.mp3",
+  "supermarket": "audio/46d7115f40.mp3",
+  "taxi": "audio/35e768d304.mp3",
   "tea": "audio/7239ea2b5d.mp3",
   "teacher": "audio/8d78838543.mp3",
+  "ten": "audio/b1b9a972cc.mp3",
+  "that": "audio/21582c6c30.mp3",
   "the bill": "audio/4e84fdf726.mp3",
   "the door": "audio/8949f1678c.mp3",
   "their": "audio/0e66be14b8.mp3",
+  "these": "audio/bd4c4ea1b4.mp3",
   "they": "audio/2bb3d86d95.mp3",
   "they, their": "audio/1de3d550bc.mp3",
+  "thirteen": "audio/422ecc084f.mp3",
+  "this": "audio/9e925e9341.mp3",
+  "those": "audio/43a0a1e821.mp3",
   "three": "audio/35d6d33467.mp3",
   "three books": "audio/817d7016cd.mp3",
   "tired": "audio/287f44f35e.mp3",
+  "toilet": "audio/4568c10342.mp3",
+  "twelve": "audio/15f6f8dc03.mp3",
+  "twenty": "audio/ab389edaab.mp3",
   "two": "audio/b8a9f715db.mp3",
   "two children": "audio/f9230c5048.mp3",
   "two cups": "audio/40d341d484.mp3",
@@ -2650,6 +4252,7 @@
   "water": "audio/9460370bb0.mp3",
   "we": "audio/ff1ccf57e9.mp3",
   "we, our": "audio/b708c38a99.mp3",
+  "where": "audio/567904efe9.mp3",
   "wife": "audio/bb4694a26a.mp3",
   "wine": "audio/3f206bd2d4.mp3",
   "you": "audio/639bae9ac6.mp3",
